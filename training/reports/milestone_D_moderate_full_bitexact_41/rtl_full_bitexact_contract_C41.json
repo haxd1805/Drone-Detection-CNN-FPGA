@@ -1,0 +1,32 @@
+{
+  "status": "GENERATED_NOT_SIMULATED",
+  "checkpoint_sha256": "f81e7b5ee9dafd3ac6b22373633746d98e02ff5f7212c708b6fb3b6a9b1cec63",
+  "moderate_rtl_sha256": "2ceb61b6f998d003fe0b626b0ac8468d93899535b8e828b3ff0e04257da318ce",
+  "rom_contract_sha256": "6c1f9f993d5885c99ed516ec03907d37a8f09010e401351629e340fa0fc884da",
+  "script40_contract_sha256": "60e0fb2a1a32049091e7952a5d0246950cd55c49562541e68e70d76df2ff6b76",
+  "source_train_tile": "datasets/processed/roboflow_v10_uav96_4tiles_PROVISIONAL_V2/images/train/rf_0107a92c4adf32_t2.png",
+  "train_tile_sha256": "e19260165cb704470eec697ca8625d3afa6476275662ad40ba98c97036b35f38",
+  "source_npz_sha256": "ab147d2f1daaf55283f75e82e87e29e4f75820a9e4690e6b1e9ab3a5cedf45fc",
+  "write_counts": {
+    "conv1": 13824,
+    "conv2": 5760,
+    "conv3": 8064,
+    "conv4": 8064,
+    "head": 2880
+  },
+  "total_writes": 38592,
+  "script36_head_reference_equal": true,
+  "generated_file_sha256": {
+    "gold_conv1.hex": "73f45051f885c69b6919c7feb57fd3a2d27c3cda33b6728e5222ffe3db144659",
+    "gold_conv2.hex": "ec39a29a7e959dfc42e8767955e9eec8faf44351347d2b6f090ffb2210381e83",
+    "gold_conv3.hex": "c1b6c660bc7ec77f27f56a39973b3633f7026fe37ced0d31484c18a711b0959d",
+    "gold_conv4.hex": "5a216ab3d3f15001a53f2cfc6a15a12fa49bb86f45e92f8aa024e8278a912855",
+    "gold_head.hex": "1305492f8c919d773d5d8c5308c97a67fd00e4651c0d09614edec41043d67e5b",
+    "input_train.hex": "e833228423bca12a5967c9fe3e84baf51ed251f3de21c6a270283fc112301585",
+    "tb_uav41_full.v": "8bc1f4c2eb0ab8b4dcfa4900d0baff42e9ca95567afdc513dec44bcb36e16051"
+  },
+  "test_inferred": false,
+  "validation_inferred": false,
+  "rtl_modified": false,
+  "note": "This JSON is created before running Icarus; only simulation log can prove full bit-exact PASS."
+}

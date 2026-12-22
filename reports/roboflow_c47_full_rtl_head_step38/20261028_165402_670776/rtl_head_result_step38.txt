@@ -1,0 +1,5 @@
+STEP38 REAL ICARUS FULL CNN RTL -> TRAIN PC GOLDEN HEAD
+status: STEP38_VERIFY_RTL_HEAD_BYTE_EXACT_PASS
+sim return code: 0
+mismatches: []
+Source files never modified. This is simulation, NOT FPGA board validation.

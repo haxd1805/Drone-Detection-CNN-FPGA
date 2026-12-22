@@ -1,0 +1,99 @@
+{
+  "status": "STEP27_TRAIN_ONLY_INT8_Q24_PC_GOLDEN_NOT_RTL_CERTIFIED",
+  "created_utc": "2026-10-27T17:36:49.198026+00:00",
+  "vector_count": 8,
+  "train_positive": 4,
+  "train_negative": 4,
+  "source_groups": 8,
+  "uncertain_overlap": 0,
+  "calibration_overlap": 0,
+  "checkpoint_sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960",
+  "npz_sha256": "9f86cbbe6b8499a36ad9de5b9937fd9f56dfa138e6e5bd4d66bb738864208444",
+  "script36_sha256": "5945731795bbdf549135504036bce72b0efc3f08c9cc82d8391cb0d6cf6d5232",
+  "step26_summary_sha256": "d65fffb71fdc36b947fb6c933706d45146ce2e79f06bedbee43ea593892f76d2",
+  "step26_csv_sha256": "2e197155c1b59fc240cd73d65f55abc1f8eef8cd35902ce48f6277ed87399652",
+  "dataset_manifest_sha256": "c432290980928f963c80172e866cc8df5d652da4742ad2af80ea950879c1022d",
+  "quantization_reference": "Original Script36 conv_integer -> ReLU -> pooled acc -> signed-magnitude Q24 rounding/clamp",
+  "raw_binary_order": "C-contiguous input 96x96 U8; head [5,24,24] S8 channel-major (CHW)",
+  "source": "TRAIN non-calibration samples only",
+  "test_images_or_labels_opened": false,
+  "val_images_or_labels_opened": false,
+  "training_or_parameter_tuning": false,
+  "weights_rom_rtl_hex_modified": false,
+  "rtl_bit_exact_verified": false,
+  "fpga_ready": false,
+  "vectors": [
+    {
+      "tile_name": "rf_cff952e8eebaab_t3",
+      "kind": "positive",
+      "source_group": "iapldrone1_mp4",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_01_rf_cff952e8eebaab_t3",
+      "npz_sha256": "54af439ed537ce871ec0d12bf9f58419deaedc673dd2069e3d7591da9d75b129",
+      "head_bin_sha256": "ee36c416f63a48f55f4a2ec36b2beb127e6715c61a9d4d0b305298e0bb9756d9",
+      "top1_index": 234
+    },
+    {
+      "tile_name": "rf_487b116896db61_t4",
+      "kind": "positive",
+      "source_group": "istockphoto-1185645265-640_adpp_is-1-_mp4",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_02_rf_487b116896db61_t4",
+      "npz_sha256": "8c8a8fedf592ffd43e9b710deee26c3c0b431f41eee8aed8f2382e64b3db7f21",
+      "head_bin_sha256": "70fa0fb306e2ba45716c71c47328057a1d9cd190b01eaaee71665db538e61136",
+      "top1_index": 416
+    },
+    {
+      "tile_name": "rf_0b7eb5351b3bc3_t2",
+      "kind": "positive",
+      "source_group": "istockphoto-1309730400-640_adpp_is-1-_mp4",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_03_rf_0b7eb5351b3bc3_t2",
+      "npz_sha256": "39a48e85eeeaae204bb589f7588665ba983d94a1732d8134bed8ffed244efbe2",
+      "head_bin_sha256": "7eac349a5d2bb089816a2557e77ec1638945e9c2f6ac6f8c9bee733bf30ee86a",
+      "top1_index": 182
+    },
+    {
+      "tile_name": "rf_ee970cb6fb3571_t4",
+      "kind": "positive",
+      "source_group": "istockphoto-459375862-640_adpp_is_mp4",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_04_rf_ee970cb6fb3571_t4",
+      "npz_sha256": "68d52fdeb8b404c0f334b4e34162f5ecb8ff24306380c0f427076c3e4b26fef3",
+      "head_bin_sha256": "c45a4366c93ef586a5fb6e0965cc2cd14d4270ea73caa5898c4180085ba6186f",
+      "top1_index": 101
+    },
+    {
+      "tile_name": "rf_123a03f59af696_t2",
+      "kind": "negative",
+      "source_group": "img-20221117-wa0012",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_05_rf_123a03f59af696_t2",
+      "npz_sha256": "a25f1115456e218d84e7b169ecb379cb2dd963a49f096e9686d9489a039ddecc",
+      "head_bin_sha256": "d6be60c4f29540f8cdbed43d6e88dda109ff6644f4a9686a043cf51db904c6bc",
+      "top1_index": 456
+    },
+    {
+      "tile_name": "rf_02432dd125c9bc_t3",
+      "kind": "negative",
+      "source_group": "img-20241224-wa0059",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_06_rf_02432dd125c9bc_t3",
+      "npz_sha256": "245df0f966ddc36b0da992c1e3e9992fa3a1bd1f197aaefd76ca3271d1c39f77",
+      "head_bin_sha256": "676f0f93e1a82cdea0515396d23ad1a1f1c775ae280ff5c3275b78b2122eecf3",
+      "top1_index": 76
+    },
+    {
+      "tile_name": "rf_82890ff5c0c442_t2",
+      "kind": "negative",
+      "source_group": "204",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_07_rf_82890ff5c0c442_t2",
+      "npz_sha256": "34e687ac8ef8249f240bb405ccc97f2a257c6fc206afb9c6ea5b920e946c0806",
+      "head_bin_sha256": "ca3bc93b7d7ea6d5348e17a476613185a663ddab9ce1a8f4f78d180e593b8232",
+      "top1_index": 388
+    },
+    {
+      "tile_name": "rf_df9f7c26176ddc_t1",
+      "kind": "negative",
+      "source_group": "img_20231117_180141211",
+      "vector_directory": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_train_golden_step27\\20261028_003648_327530\\vectors\\vector_08_rf_df9f7c26176ddc_t1",
+      "npz_sha256": "1a6505b46df8bbf443ab62596d4e7c22fc078e31df89ee0ca985487ee09dc8be",
+      "head_bin_sha256": "aab03d9f284a1076ec64b654ebdf5c91aec283736ccc06793712bf58d32559c3",
+      "top1_index": 0
+    }
+  ]
+}

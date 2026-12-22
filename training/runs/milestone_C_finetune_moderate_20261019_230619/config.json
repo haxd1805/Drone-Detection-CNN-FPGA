@@ -1,0 +1,22 @@
+{
+  "status": "STRUCTURED_FLOAT32_FINETUNE_ONLY",
+  "preset": "moderate",
+  "channels": [
+    6,
+    10,
+    14,
+    14
+  ],
+  "epochs": 25,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "seed": 2026,
+  "device": "cpu",
+  "threshold": 0.5,
+  "dataset": "C:\\FPGA\\Projects\\UAV_CNN_PRIMER25K\\datasets\\processed\\roboflow_v10_uav96_4tiles_PROVISIONAL_V2",
+  "original_baseline_sha256": "49cac726f0b7c454a065d36b0c2f1f6efd1ced46d145f4a9a8978150216ed6fc",
+  "objective": "Script26 V3 grid ranking (same as Roboflow baseline)",
+  "checkpoint_selection": "best VAL AP50 (epoch 0 candidate included); best VAL rank CE",
+  "test_scored": false,
+  "fpga_deployed": false
+}

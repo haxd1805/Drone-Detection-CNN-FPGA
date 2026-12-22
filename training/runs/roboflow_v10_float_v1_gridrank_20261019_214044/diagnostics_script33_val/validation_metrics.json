@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "model": "FLOAT32, not quantized",
+  "split_scored": "val",
+  "test_images_inferred": false,
+  "checkpoint": "C:\\FPGA\\Projects\\UAV_CNN_PRIMER25K\\training\\runs\\roboflow_v10_float_v1_gridrank_20261019_214044\\model_best_val_ap50.pth",
+  "epoch": 11,
+  "threshold": 0.5,
+  "dataset": "C:\\FPGA\\Projects\\UAV_CNN_PRIMER25K\\datasets\\processed\\roboflow_v10_uav96_4tiles_PROVISIONAL_V2",
+  "num_val_tiles": 142,
+  "metrics": {
+    "precision50": 0.7372262773722628,
+    "recall50": 0.8559322033898306,
+    "f1_50": 0.792156862745098,
+    "ap50": 0.7276183426955122,
+    "positive_tiles": 118,
+    "negative_tiles": 24,
+    "num_gt": 118,
+    "gt_top1": 46,
+    "gt_top5": 108,
+    "median_gt_rank": 2.0,
+    "median_obj_pos": 0.9893368482589722,
+    "median_obj_neg": 0.7796654999256134,
+    "tp": 101,
+    "fp": 36,
+    "fn": 17
+  },
+  "comparison_to_history": {
+    "ap50": {
+      "computed": 0.7276183426955122,
+      "history": 0.7276183426955122,
+      "delta": 0.0
+    },
+    "f1_50": {
+      "computed": 0.792156862745098,
+      "history": 0.792156862745098,
+      "delta": 0.0
+    },
+    "precision50": {
+      "computed": 0.7372262773722628,
+      "history": 0.7372262773722628,
+      "delta": 0.0
+    },
+    "recall50": {
+      "computed": 0.8559322033898306,
+      "history": 0.8559322033898306,
+      "delta": 0.0
+    },
+    "tp": {
+      "computed": 101,
+      "history": 101,
+      "delta": 0
+    },
+    "fp": {
+      "computed": 36,
+      "history": 36,
+      "delta": 0
+    },
+    "fn": {
+      "computed": 17,
+      "history": 17,
+      "delta": 0
+    },
+    "gt_top1": {
+      "computed": 46,
+      "history": 46,
+      "delta": 0
+    }
+  },
+  "metric_deviations": [],
+  "preview_note": "GREEN is GT, RED is model prediction; red boxes shown even below threshold",
+  "cautions": [
+    "One prediction per 96x96 tile; not full 160x120 four-tile fusion.",
+    "Provisional group split; not an independently verified final test.",
+    "Roboflow positives spot-checked, not fully human relabeled."
+  ]
+}

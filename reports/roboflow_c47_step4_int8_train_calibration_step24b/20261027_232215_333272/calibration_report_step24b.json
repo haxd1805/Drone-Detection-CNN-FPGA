@@ -1,0 +1,171 @@
+{
+  "status": "STEP24B_TRAIN_ONLY_PC_INT8_Q24_CALIBRATED_NOT_RTL_VERIFIED",
+  "created_utc": "2026-10-27T16:22:15.344223+00:00",
+  "selected_checkpoint": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\training\\new_experiments\\roboflow_v10_c47_step4_hardneg_bbox_20261026_181523\\model_best_val_ap50.pth",
+  "selected_checkpoint_sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960",
+  "dataset_split_used_for_quantization": "TRAIN ONLY",
+  "selection_positive": 48,
+  "selection_negative": 16,
+  "selection_source_groups": 61,
+  "plan_revision": "Step23B_EXCLUDES_ALL_8_UNCERTAIN",
+  "selection_file": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_int8_calibration_plan_step23b\\20261027_200151_048588\\calibration_plan_step23b.json",
+  "selection_sha256": "ab9cdb9daa5def29863a0a6305a6ce8b4408c8c45449b48a1b67655737dbc08b",
+  "manifest_sha256": "c432290980928f963c80172e866cc8df5d652da4742ad2af80ea950879c1022d",
+  "step13_held_csv_sha256": "af9d2d7952bce5f55e8ad0b55794c8541407ed53d9b0fa84dac6940327fcd3a7",
+  "step21_test_audit_sha256": "22e2183cfd92866a278cc72bf4ca044238193549b39ff3b5a79cd0027042d797",
+  "script36_source_path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\training\\baseline_from_V6_1\\scripts\\36_calibrate_moderate_int8_q24_v1.py",
+  "script36_sha256": "5945731795bbdf549135504036bce72b0efc3f08c9cc82d8391cb0d6cf6d5232",
+  "script37_source_path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\training\\baseline_from_V6_1\\scripts\\37_compare_moderate_int8_full_val_v1.py",
+  "script37_sha256": "51c29a5bc11d5dffba4bad5fe8a72a90ee59dba29374d98a80e70e545303bca9",
+  "step4_source_sha256": "a473ef0c385ab7d5e93e33eac09a6eb6fe80170e16b2bf3185b83f751478858a",
+  "step23b_script_sha256": "303b56e75309404078f944dff6cd332c9fde4c9b85a66a51420e93e3e870db31",
+  "old_step24_script_sha256": "003c543ffde0a420a2106c1e0b172b0812fff7072516099fe0e9875827f5be8c",
+  "quantization": {
+    "input": "U8 raw grayscale /255; zp=0",
+    "weights": "S8 symmetric per-output-channel, np.rint, clamp -127..127",
+    "bias": "I32 per-output-channel, np.rint",
+    "activations": "U8 per-layer common max/255; max ReLU after Conv1-4; two maxpools",
+    "head": "S8 per-output-channel max(abs(logit))/127",
+    "requant": "Q24 unsigned multiplier, magnitude round half away from zero",
+    "output": "5x24x24 signed INT8, per-head-channel output scale"
+  },
+  "activation_output_scales": {
+    "conv1": 0.010099068809958065,
+    "conv2": 0.009250665178485945,
+    "conv3": 0.022032027151070388,
+    "conv4": 0.05771718492694929,
+    "head": [
+      0.1900045590137872,
+      0.014304910119124286,
+      0.02377303003326176,
+      0.025060039805615043,
+      0.02428299798740177
+    ]
+  },
+  "multiplier_ranges": {
+    "conv1": [
+      929,
+      25077
+    ],
+    "conv2": [
+      39548,
+      59334
+    ],
+    "conv3": [
+      12198,
+      29198
+    ],
+    "conv4": [
+      4214,
+      24601
+    ],
+    "head": [
+      17005,
+      181029
+    ]
+  },
+  "weight_ranges": {
+    "conv1": [
+      -127,
+      127
+    ],
+    "conv2": [
+      -127,
+      127
+    ],
+    "conv3": [
+      -127,
+      127
+    ],
+    "conv4": [
+      -127,
+      127
+    ],
+    "head": [
+      -127,
+      127
+    ]
+  },
+  "integer_train_spot_checks": [
+    {
+      "train_tile": "rf_f1f57dbca8d7df_t2",
+      "float_score": 0.8241591985814752,
+      "int8_score": 0.8468416060843836,
+      "float_vs_int8_same_top_cell": true,
+      "float_box": [
+        0.47378186312995973,
+        0.3146118467514595,
+        0.26822267165517855,
+        0.2706763146493624
+      ],
+      "int8_box": [
+        0.47391781593402854,
+        0.3144751360253108,
+        0.27341959612619354,
+        0.2746174924456583
+      ]
+    },
+    {
+      "train_tile": "rf_41600040659256_t4",
+      "float_score": 0.8959646846556547,
+      "int8_score": 0.9072116522460597,
+      "float_vs_int8_same_top_cell": true,
+      "float_box": [
+        0.3965769617100861,
+        0.5552058630029508,
+        0.30598802204847,
+        0.27017549086114406
+      ],
+      "int8_box": [
+        0.3965780632740512,
+        0.5553705896448095,
+        0.30961468985732804,
+        0.2698068180987853
+      ]
+    },
+    {
+      "train_tile": "rf_6db481744273a1_t2",
+      "float_score": 0.0004484395534779944,
+      "int8_score": 0.0007311406927215676,
+      "float_vs_int8_same_top_cell": false,
+      "float_box": [
+        0.023939427841231067,
+        0.3861183884118238,
+        0.2583585365427337,
+        0.23766756417149262
+      ],
+      "int8_box": [
+        0.10401765972719691,
+        0.3866124832787332,
+        0.17096797772906291,
+        0.1710229278252345
+      ]
+    },
+    {
+      "train_tile": "rf_e45ae0c7eb3628_t2",
+      "float_score": 0.9045701554139617,
+      "int8_score": 0.9220160264340016,
+      "float_vs_int8_same_top_cell": true,
+      "float_box": [
+        0.14497267556375334,
+        0.8544533459800036,
+        0.28007573794773577,
+        0.27538151763999225
+      ],
+      "int8_box": [
+        0.14479113765696308,
+        0.8544142907340843,
+        0.28348875727633766,
+        0.27948111123912645
+      ]
+    }
+  ],
+  "param_file": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_c47_step4_int8_train_calibration_step24b\\20261027_232215_333272\\INT8_Q24_PARAMETERS_STEP24_PC_ONLY_NOT_HEX.npz",
+  "param_file_sha256": "9f86cbbe6b8499a36ad9de5b9937fd9f56dfa138e6e5bd4d66bb738864208444",
+  "test_scored_or_opened_again": false,
+  "val_scored_or_opened": false,
+  "int8_rtl_bit_exact": false,
+  "rom_hex_generated": false,
+  "fpga_deployed": false,
+  "warning": "PC NumPy INTEGER REFERENCE ONLY; no VAL/TEST inference; independent golden/RTL verification required."
+}

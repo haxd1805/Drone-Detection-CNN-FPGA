@@ -1,0 +1,26 @@
+# Python & OS
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# Du lieu & anh quay thuc dia qua nang (giu tren may, khong day GitHub)
+datasets/
+STEP62_CAMERA_AEC60_V1/field_test_outdoor/sessions/
+tools/**/captures*/
+**/captures/
+**/captures_step62/
+
+# File trung gian nang cua Gowin EDA & Mo phong (van giu src/, .gprj, .tcl, .rpt.txt, .fs)
+**/impl/temp/
+**/impl/gwsynthesis/RTL_GAO/
+*.pr
+*.vg
+*.vo
+*.sdf
+*.posp
+*.bin
+*.vcd
+*.vvp
+*.gprj.user

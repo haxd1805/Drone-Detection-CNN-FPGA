@@ -1,0 +1,2 @@
+# Python >=3.10; only for review contact sheets
+Pillow>=9.0,<13

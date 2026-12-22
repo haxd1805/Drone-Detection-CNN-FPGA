@@ -1,0 +1,46 @@
+{
+  "status": "STEP20_ONE_TIME_LOCKED_TEST_FLOAT32_EVALUATED",
+  "test_evaluated": true,
+  "rerun_forbidden": true,
+  "test_tiles": 93,
+  "positive_tiles": 77,
+  "negative_tiles": 16,
+  "float32_checkpoint_sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960",
+  "step19_locked_protocol_sha256": "22f5241386498b4b850022a99fe8c92a5f674d6974ab828fa412261d91918b63",
+  "decoder": "one 24x24 grid-cell argmax objectness, sigmoid tx ty tw th, no NMS",
+  "confidence_threshold": 0.5,
+  "iou_threshold": 0.5,
+  "split_source_disjoint_per_manifest": true,
+  "metrics_original_script26_single_argmax": {
+    "precision50": 0.7790697674418605,
+    "recall50": 0.8701298701298701,
+    "f1_50": 0.8220858895705522,
+    "ap50": 0.797011067420381,
+    "positive_tiles": 77,
+    "negative_tiles": 16,
+    "num_gt": 77,
+    "gt_top1": 45,
+    "gt_top5": 68,
+    "median_gt_rank": 1,
+    "median_obj_pos": 0.9849381446838379,
+    "median_obj_neg": 0.7960183620452881,
+    "tp": 67,
+    "fp": 19,
+    "fn": 10
+  },
+  "categories_fixed_confidence": {
+    "POS_LOCALIZED": 67,
+    "POS_WRONG_BOX": 9,
+    "POS_LOW_SCORE": 1,
+    "NEG_FP": 10,
+    "NEG_TN": 6
+  },
+  "limitations": [
+    "Not full-frame mAP or real-time camera FPS",
+    "Roboflow V10 provisional source-disjoint TEST only",
+    "TEST cannot be used to tune or select another model",
+    "Float32 only; FPGA INT8/RTL bit-exact verification still pending"
+  ],
+  "training_performed": false,
+  "int8_or_fpga_deployed": false
+}

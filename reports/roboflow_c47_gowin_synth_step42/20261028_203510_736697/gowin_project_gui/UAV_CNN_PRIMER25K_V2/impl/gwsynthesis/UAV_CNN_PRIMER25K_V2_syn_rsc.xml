@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="uav_cnn_pingpong_4mac_packed_moderate_v1" Register="836" Alu="717" Lut="3047" MULT12X12="4" T_Register="967(836)" T_Alu="717(717)" T_Lut="3054(3047)" T_MULT12X12="4(4)" T_Bsram="21(0)">
+ <SubModule name="u_c1_rom" Register="32" Lut="1" T_Register="32(32)" T_Lut="1(1)"/>
+ <SubModule name="u_c2_rom" Lut="1" Bsram="1" T_Lut="1(1)" T_Bsram="1(1)"/>
+ <SubModule name="u_c3_rom" Register="33" Lut="1" Bsram="2" T_Register="33(33)" T_Lut="1(1)" T_Bsram="2(2)"/>
+ <SubModule name="u_c4_rom" Register="33" Lut="1" T_Register="33(33)" T_Lut="1(1)"/>
+ <SubModule name="u_hd_rom" Register="33" Lut="1" Bsram="2" T_Register="33(33)" T_Lut="1(1)" T_Bsram="2(2)"/>
+ <SubModule name="u_bank_a" Lut="1" Bsram="8" T_Lut="1(1)" T_Bsram="8(8)"/>
+ <SubModule name="u_bank_b" Lut="1" Bsram="8" T_Lut="1(1)" T_Bsram="8(8)"/>
+</Module>

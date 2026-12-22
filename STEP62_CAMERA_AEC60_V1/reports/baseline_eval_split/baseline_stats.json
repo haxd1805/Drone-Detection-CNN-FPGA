@@ -1,0 +1,47 @@
+{
+  "negative_100": {
+    "frames": 100,
+    "with_detection": 27,
+    "box_count": 45,
+    "detection_fraction": 0.27,
+    "score_min": 128,
+    "score_max": 253,
+    "score_ge_128": 45,
+    "score_ge_200": 24,
+    "score_ge_240": 12,
+    "warning_frames": 0,
+    "error_frames": 0,
+    "fp_bursts": 7,
+    "parse_errors": 0
+  },
+  "positive_40": {
+    "frames": 222,
+    "with_detection": 179,
+    "box_count": 246,
+    "detection_fraction": 0.8063063063063063,
+    "score_min": 128,
+    "score_max": 255,
+    "score_ge_128": 246,
+    "score_ge_200": 196,
+    "score_ge_240": 151,
+    "warning_frames": 0,
+    "error_frames": 0,
+    "fp_bursts": null,
+    "parse_errors": 0
+  },
+  "sky_negative_10": {
+    "frames": 25,
+    "with_detection": 0,
+    "box_count": 0,
+    "detection_fraction": 0.0,
+    "score_min": null,
+    "score_max": null,
+    "score_ge_128": 0,
+    "score_ge_200": 0,
+    "score_ge_240": 0,
+    "warning_frames": 0,
+    "error_frames": 0,
+    "fp_bursts": 0,
+    "parse_errors": 0
+  }
+}

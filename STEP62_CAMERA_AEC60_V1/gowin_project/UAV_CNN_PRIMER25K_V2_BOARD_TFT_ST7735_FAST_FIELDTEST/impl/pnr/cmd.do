@@ -1,0 +1,19 @@
+-d C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\STEP62_CAMERA_AEC60_V1\gowin_project\UAV_CNN_PRIMER25K_V2_BOARD_TFT_ST7735_FAST_FIELDTEST\impl\gwsynthesis\UAV_CNN_PRIMER25K_V2_BOARD_TFT_ST7735_FAST_FIELDTEST.vg
+-p GW5A-25A-MBGA121N-1
+-pn GW5A-LV25MG121NC1/I0
+-cst C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\STEP62_CAMERA_AEC60_V1\gowin_project\UAV_CNN_PRIMER25K_V2_BOARD_TFT_ST7735_FAST_FIELDTEST\src\uav_cam85_c47_board_stage_v1.cst
+-cfg C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\STEP62_CAMERA_AEC60_V1\gowin_project\UAV_CNN_PRIMER25K_V2_BOARD_TFT_ST7735_FAST_FIELDTEST\impl\pnr\device.cfg
+-sdc C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\STEP62_CAMERA_AEC60_V1\gowin_project\UAV_CNN_PRIMER25K_V2_BOARD_TFT_ST7735_FAST_FIELDTEST\src\uav_cam85_c47_board_stage_v1.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
+-enable_dsrm 0

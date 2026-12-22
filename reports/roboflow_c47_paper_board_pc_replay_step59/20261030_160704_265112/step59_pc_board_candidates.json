@@ -1,0 +1,178 @@
+{
+  "build": "STEP59_PAPER_UAV_STEP57_PC_INT8_CANDIDATES_20261030",
+  "frame_sha256": "6413818dc542af195864573744e7f32c882562bdf7d060dda13d5418f8279587",
+  "frame_sum32": 3710457,
+  "board_debug_json_sha256": "078cd4a5080ead0760fa88b6bff67eead75372e8bdfe85e92992fee0db6b9731",
+  "npz_sha256": "9f86cbbe6b8499a36ad9de5b9937fd9f56dfa138e6e5bd4d66bb738864208444",
+  "numeric_script_sha256": "5945731795bbdf549135504036bce72b0efc3f08c9cc82d8391cb0d6cf6d5232",
+  "candidate_match_mask": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "candidate_matches": 4,
+  "pc_candidates": [
+    {
+      "tile": 0,
+      "detected": true,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    },
+    {
+      "tile": 1,
+      "detected": true,
+      "score_q8": 202,
+      "box_frame": [
+        67,
+        50,
+        97,
+        74
+      ]
+    },
+    {
+      "tile": 2,
+      "detected": true,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    },
+    {
+      "tile": 3,
+      "detected": true,
+      "score_q8": 202,
+      "box_frame": [
+        67,
+        50,
+        97,
+        74
+      ]
+    }
+  ],
+  "board_candidates": [
+    {
+      "tile": 0,
+      "detected": true,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    },
+    {
+      "tile": 1,
+      "detected": true,
+      "score_q8": 202,
+      "box_frame": [
+        67,
+        50,
+        97,
+        74
+      ]
+    },
+    {
+      "tile": 2,
+      "detected": true,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    },
+    {
+      "tile": 3,
+      "detected": true,
+      "score_q8": 202,
+      "box_frame": [
+        67,
+        50,
+        97,
+        74
+      ]
+    }
+  ],
+  "pc_nms": [
+    {
+      "tile": 0,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    },
+    {
+      "tile": 1,
+      "score_q8": 202,
+      "box_frame": [
+        67,
+        50,
+        97,
+        74
+      ]
+    }
+  ],
+  "board_nms": [
+    {
+      "tile": 0,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    },
+    {
+      "tile": 2,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    }
+  ],
+  "expected_step58_pc_nms": [
+    {
+      "tile": 0,
+      "score_q8": 227,
+      "box_frame": [
+        55,
+        47,
+        85,
+        69
+      ]
+    },
+    {
+      "tile": 1,
+      "score_q8": 202,
+      "box_frame": [
+        67,
+        50,
+        97,
+        74
+      ]
+    }
+  ],
+  "pc_nms_matches_step58": true,
+  "pc_nms_matches_board": false,
+  "test_reopened": false,
+  "gowin_modified": false,
+  "rtl_modified": false
+}

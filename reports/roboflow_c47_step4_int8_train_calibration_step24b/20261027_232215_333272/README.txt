@@ -1,0 +1,3 @@
+STEP24: TRAIN ONLY CALIBRATION; PC REFERENCE NOT BIT-EXACT OR FPGA-READY.
+DO NOT COPY THE NEW NPZ INTO LEGACY FPGA PROJECT.
+No TEST or VAL inference was performed. All golden verification is still pending.

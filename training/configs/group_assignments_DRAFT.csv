@@ -1,0 +1,8 @@
+group_hint,proposed_split,notes
+video14,train,Preliminary group only; verify source video identity
+video15,test,Preliminary group only; verify source video identity
+video16,train,Preliminary group only; verify source video identity
+video17,val,Preliminary group only; verify source video identity
+video18,train,Preliminary group only; verify source video identity
+video19,test,Preliminary group only; verify source video identity
+other_or_ambiguous,hold,Do not use until source grouping is confirmed

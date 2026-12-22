@@ -1,0 +1,11 @@
+CANDIDATE ROMs FOR VERIFICATION ONLY - NOT FPGA READY
+Legacy RTL still hard-codes 6-12-18-18 and data/uav_v3_s1/. DO NOT copy files there.
+Moderate channel sequence input/conv1/conv2/conv3/conv4/head: 1/6/10/14/14/5.
+Packed ROM depths Conv1/2/3/4/head: 18/162/360/504/28 words x32 bits.
+Group-major address = floor(oc/4) * (Cin*K*K) + ci*K*K + ky*K+kx.
+Lane j byte at [8*j+7 : 8*j], signed twos complement INT8.
+Head uses 5 DIFFERENT signed output scales; legacy postprocessor MUST be revised.
+Requirements before FPGA: create a NEW RTL Moderate variant with updated channel counts,
+all feature-map strides/depths and ROM addresses; adapt head decoder; run Icarus/Gowin
+layer-level bit-exact verification against Script36; then synthesize and check timing.
+This export checks HEX packing ONLY. Never assume FPGA equivalence from PASS here.

@@ -1,0 +1,15 @@
+label,layer,start_cycle,end_cycle,cycles,mac_issue_accum_cycles,pos_done_pool_cycles,requant_cycles,write_advance_cycles,init_cycles,mac_measured,mac_theory,clock_hz,time_ms
+step62_F005D_tile0,Conv1+Pool1,9222,615174,605953,331776,18432,223488,27648,4609,497664,497664,50000000,12.11906
+step62_F005D_tile0,Conv2+Pool2,615175,1485511,870337,746496,6912,103680,11520,1729,1244160,1244160,50000000,17.40674
+step62_F005D_tile0,Conv3,1485512,2055752,570241,414720,2304,134784,16128,2305,725760,725760,50000000,11.40482
+step62_F005D_tile0,Conv4,2055753,2791881,736129,580608,2304,134784,16128,2305,1016064,1016064,50000000,14.72258
+step62_F005D_tile0,Head1x1,2791882,2886346,94465,32256,1152,54144,5760,1153,40320,40320,50000000,1.8893
+step62_F005D_tile0,CNN_tile_start_to_done,9222,2886347,2877125,2105856,31104,573696,77184,12101,3523968,3523968,50000000,57.5425
+step62_F005D_tile0,input_load_9216px,4,9221,9217,,,,,,,,50000000,0.18434
+train_tile,CNN_tile_start_to_done,9222,2886347,2877125,2105856,31104,573696,77184,12101,3523968,3523968,50000000,57.5425
+edges_tile,CNN_tile_start_to_done,9222,2886347,2877125,2105856,31104,573696,77184,12101,3523968,3523968,50000000,57.5425
+gradient_tile,CNN_tile_start_to_done,9222,2886347,2877125,2105856,31104,573696,77184,12101,3523968,3523968,50000000,57.5425
+# Provenance: STEP62_CAMERA_AEC60_V1/gowin_project/UAV_CNN_PRIMER25K_V2_BOARD_STEP4/src/uav_cnn_pingpong_4mac_packed_moderate_v1.v + src/rom/*.hex (unmodified),,,,,,,,,,,,,
+# Bitstream SHA256: 9DE250C9B349142D1CFC59751D09D71510FEBDFC93C08DE603BEA2D0FD861479,,,,,,,,,,,,,
+# Input tile step62_F005D_tile0: cropped (0,0)-(95,95) directly from STEP62_CAMERA_AEC60_V1/tools/uart_monitor/captures_step62/frame_00001_F005D.raw,,,,,,,,,,,
+# Cycle count is 100% deterministic (data-independent): 4 different input tiles -> identical 2,877,125 cycles.,,,,,,,,,,,

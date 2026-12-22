@@ -1,0 +1,79 @@
+{
+  "status": "STEP26_FP32_INT8_VAL_DIAGNOSTIC_ONLY_NOT_MODEL_RESELECTION",
+  "n_val_tiles": 142,
+  "n_val_positive": 118,
+  "n_val_negative": 24,
+  "float_metrics": {
+    "precision50": 0.751937984496124,
+    "recall50": 0.8220338983050848,
+    "f1_50": 0.7854251012145749,
+    "ap50": 0.699868219428774,
+    "positive_tiles": 118,
+    "negative_tiles": 24,
+    "num_gt": 118,
+    "gt_top1": 48,
+    "gt_top5": 108,
+    "median_gt_rank": 2.0,
+    "median_obj_pos": 0.9740813862280451,
+    "median_obj_neg": 0.4052095116774421,
+    "tp": 97,
+    "fp": 32,
+    "fn": 21
+  },
+  "int8_metrics": {
+    "precision50": 0.7218045112781954,
+    "recall50": 0.8135593220338984,
+    "f1_50": 0.7649402390438247,
+    "ap50": 0.6893703948450352,
+    "positive_tiles": 118,
+    "negative_tiles": 24,
+    "num_gt": 118,
+    "gt_top1": 46,
+    "gt_top5": 110,
+    "median_gt_rank": 2.0,
+    "median_obj_pos": 0.9758917910986216,
+    "median_obj_neg": 0.5,
+    "tp": 96,
+    "fp": 37,
+    "fn": 22
+  },
+  "float_categories": {
+    "NEG_FP": 11,
+    "NEG_TN": 13,
+    "POS_LOCALIZED": 97,
+    "POS_LOW_SCORE": 0,
+    "POS_WRONG_BOX": 21
+  },
+  "int8_categories": {
+    "NEG_FP": 15,
+    "NEG_TN": 9,
+    "POS_LOCALIZED": 96,
+    "POS_LOW_SCORE": 0,
+    "POS_WRONG_BOX": 22
+  },
+  "top1_cell_match": 138,
+  "top1_cell_change": 4,
+  "median_abs_score_difference": 0.0022208537172362375,
+  "median_positive_abs_iou_difference": 0.008387326684498209,
+  "mean_abs_head_logit_difference_per_tile": 0.07381331104997478,
+  "source_groups_with_top1_change": {
+    "img-20220520-wa0002": 1,
+    "img_20231225_173300857": 1,
+    "long-mid_mp4": 1,
+    "xdynamics_leading_drone_spectacular_background_photography_shot_9c00f925-792b-4156-a361-c16624647865-1170x650": 1
+  },
+  "val_diagnostic_not_calibration": true,
+  "test_opened_or_scored_again": false,
+  "no_training_or_model_selection": true,
+  "rtl_bit_exact": false,
+  "fpga_ready": false,
+  "created_utc": "2026-10-27T16:49:32.920472+00:00",
+  "provenance": {
+    "checkpoint_sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960",
+    "npz_sha256": "9f86cbbe6b8499a36ad9de5b9937fd9f56dfa138e6e5bd4d66bb738864208444",
+    "step25_audit_sha256": "517c0cab5e25e8b7b9d2042978cd8a97d493ca6cdb31d77de82ba7aea0cfb81f",
+    "script36_sha256": "5945731795bbdf549135504036bce72b0efc3f08c9cc82d8391cb0d6cf6d5232",
+    "script26_sha256": "8ac442b53661ab87b136a24338dff63e634cb0e3a33c77447905aeb5908aad83",
+    "val_manifest_sha256": "c432290980928f963c80172e866cc8df5d652da4742ad2af80ea950879c1022d"
+  }
+}

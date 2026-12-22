@@ -1,0 +1,9 @@
+{
+  "status": "ONE_TIME_TEST_SCORING_CLAIMED_BEFORE_LABELS_OR_PIXELS",
+  "claimed_utc": "2026-10-27T10:39:58.721503+00:00",
+  "step19_locked_protocol_sha256": "22f5241386498b4b850022a99fe8c92a5f674d6974ab828fa412261d91918b63",
+  "selected_step4_checkpoint_sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960",
+  "manifest_sha256": "c432290980928f963c80172e866cc8df5d652da4742ad2af80ea950879c1022d",
+  "script_sha256": "26e0be633012cc5d2843ea95b09d1bedfdabdd131a7e92f77cdfd4da8b46304c",
+  "warning": "ONE SHOT: an interrupted attempt must be investigated, not rerun automatically"
+}

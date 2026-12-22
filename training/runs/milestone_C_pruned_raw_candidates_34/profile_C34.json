@@ -1,0 +1,517 @@
+{
+  "status": "PROFILING_ONLY_NOT_PRUNING_APPROVAL",
+  "source_checkpoint": "C:\\FPGA\\Projects\\UAV_CNN_PRIMER25K\\training\\runs\\roboflow_v10_float_v1_gridrank_20261019_214044\\model_best_val_ap50.pth",
+  "epoch": 11,
+  "baseline": {
+    "channels": [
+      6,
+      12,
+      18,
+      18
+    ],
+    "macs": 4841856,
+    "parameters": 5711,
+    "layers": [
+      {
+        "name": "conv1",
+        "resolution": [
+          96,
+          96
+        ],
+        "in_channels": 1,
+        "out_channels": 6,
+        "kernel": 3,
+        "macs": 497664,
+        "weights": 54,
+        "biases": 6,
+        "params": 60
+      },
+      {
+        "name": "conv2",
+        "resolution": [
+          48,
+          48
+        ],
+        "in_channels": 6,
+        "out_channels": 12,
+        "kernel": 3,
+        "macs": 1492992,
+        "weights": 648,
+        "biases": 12,
+        "params": 660
+      },
+      {
+        "name": "conv3",
+        "resolution": [
+          24,
+          24
+        ],
+        "in_channels": 12,
+        "out_channels": 18,
+        "kernel": 3,
+        "macs": 1119744,
+        "weights": 1944,
+        "biases": 18,
+        "params": 1962
+      },
+      {
+        "name": "conv4",
+        "resolution": [
+          24,
+          24
+        ],
+        "in_channels": 18,
+        "out_channels": 18,
+        "kernel": 3,
+        "macs": 1679616,
+        "weights": 2916,
+        "biases": 18,
+        "params": 2934
+      },
+      {
+        "name": "head",
+        "resolution": [
+          24,
+          24
+        ],
+        "in_channels": 18,
+        "out_channels": 5,
+        "kernel": 1,
+        "macs": 51840,
+        "weights": 90,
+        "biases": 5,
+        "params": 95
+      }
+    ],
+    "mac_definition": "multiply-accumulate pairs per one 96x96 inference (single tile); ignores pool/relu/sigmoid/control/memory cost"
+  },
+  "candidates": {
+    "light": {
+      "structure": {
+        "channels": [
+          6,
+          11,
+          16,
+          16
+        ],
+        "macs": 4151808,
+        "parameters": 4670,
+        "layers": [
+          {
+            "name": "conv1",
+            "resolution": [
+              96,
+              96
+            ],
+            "in_channels": 1,
+            "out_channels": 6,
+            "kernel": 3,
+            "macs": 497664,
+            "weights": 54,
+            "biases": 6,
+            "params": 60
+          },
+          {
+            "name": "conv2",
+            "resolution": [
+              48,
+              48
+            ],
+            "in_channels": 6,
+            "out_channels": 11,
+            "kernel": 3,
+            "macs": 1368576,
+            "weights": 594,
+            "biases": 11,
+            "params": 605
+          },
+          {
+            "name": "conv3",
+            "resolution": [
+              24,
+              24
+            ],
+            "in_channels": 11,
+            "out_channels": 16,
+            "kernel": 3,
+            "macs": 912384,
+            "weights": 1584,
+            "biases": 16,
+            "params": 1600
+          },
+          {
+            "name": "conv4",
+            "resolution": [
+              24,
+              24
+            ],
+            "in_channels": 16,
+            "out_channels": 16,
+            "kernel": 3,
+            "macs": 1327104,
+            "weights": 2304,
+            "biases": 16,
+            "params": 2320
+          },
+          {
+            "name": "head",
+            "resolution": [
+              24,
+              24
+            ],
+            "in_channels": 16,
+            "out_channels": 5,
+            "kernel": 1,
+            "macs": 46080,
+            "weights": 80,
+            "biases": 5,
+            "params": 85
+          }
+        ],
+        "mac_definition": "multiply-accumulate pairs per one 96x96 inference (single tile); ignores pool/relu/sigmoid/control/memory cost"
+      },
+      "mac_reduction_pct": 14.251724958363077,
+      "parameter_reduction_pct": 18.227981089126246,
+      "retained_zero_based_channel_indices": {
+        "conv1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "conv2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "conv3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17
+        ],
+        "conv4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    "moderate": {
+      "structure": {
+        "channels": [
+          6,
+          10,
+          14,
+          14
+        ],
+        "macs": 3523968,
+        "parameters": 3737,
+        "layers": [
+          {
+            "name": "conv1",
+            "resolution": [
+              96,
+              96
+            ],
+            "in_channels": 1,
+            "out_channels": 6,
+            "kernel": 3,
+            "macs": 497664,
+            "weights": 54,
+            "biases": 6,
+            "params": 60
+          },
+          {
+            "name": "conv2",
+            "resolution": [
+              48,
+              48
+            ],
+            "in_channels": 6,
+            "out_channels": 10,
+            "kernel": 3,
+            "macs": 1244160,
+            "weights": 540,
+            "biases": 10,
+            "params": 550
+          },
+          {
+            "name": "conv3",
+            "resolution": [
+              24,
+              24
+            ],
+            "in_channels": 10,
+            "out_channels": 14,
+            "kernel": 3,
+            "macs": 725760,
+            "weights": 1260,
+            "biases": 14,
+            "params": 1274
+          },
+          {
+            "name": "conv4",
+            "resolution": [
+              24,
+              24
+            ],
+            "in_channels": 14,
+            "out_channels": 14,
+            "kernel": 3,
+            "macs": 1016064,
+            "weights": 1764,
+            "biases": 14,
+            "params": 1778
+          },
+          {
+            "name": "head",
+            "resolution": [
+              24,
+              24
+            ],
+            "in_channels": 14,
+            "out_channels": 5,
+            "kernel": 1,
+            "macs": 40320,
+            "weights": 70,
+            "biases": 5,
+            "params": 75
+          }
+        ],
+        "mac_definition": "multiply-accumulate pairs per one 96x96 inference (single tile); ignores pool/relu/sigmoid/control/memory cost"
+      },
+      "mac_reduction_pct": 27.21865334285034,
+      "parameter_reduction_pct": 34.56487480301173,
+      "retained_zero_based_channel_indices": {
+        "conv1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "conv2": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "conv3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13,
+          15,
+          16,
+          17
+        ],
+        "conv4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17
+        ]
+      }
+    }
+  },
+  "channel_importance_L1": {
+    "conv1": {
+      "L1_filter_weight_sum": [
+        0.08339745,
+        1.68488133,
+        2.15543056,
+        1.62191737,
+        1.52053905,
+        1.58913684
+      ],
+      "ranking_best_first_zero_based": [
+        2,
+        1,
+        3,
+        5,
+        4,
+        0
+      ]
+    },
+    "conv2": {
+      "L1_filter_weight_sum": [
+        3.69743228,
+        4.23930788,
+        3.87965322,
+        4.56258488,
+        4.73886299,
+        5.63479376,
+        4.37022591,
+        4.9190793,
+        4.2014308,
+        5.83089828,
+        5.04243946,
+        5.22664928
+      ],
+      "ranking_best_first_zero_based": [
+        9,
+        5,
+        11,
+        10,
+        7,
+        4,
+        3,
+        6,
+        1,
+        8,
+        2,
+        0
+      ]
+    },
+    "conv3": {
+      "L1_filter_weight_sum": [
+        11.26916027,
+        10.35367393,
+        8.36027622,
+        7.98659134,
+        7.82359982,
+        8.65798569,
+        8.62091732,
+        9.0694685,
+        13.37552452,
+        4.60154629,
+        7.18180752,
+        3.58729124,
+        8.68432617,
+        9.31694794,
+        3.06e-06,
+        8.61893463,
+        8.11752796,
+        10.49158669
+      ],
+      "ranking_best_first_zero_based": [
+        8,
+        0,
+        17,
+        1,
+        13,
+        7,
+        12,
+        5,
+        6,
+        15,
+        2,
+        16,
+        3,
+        4,
+        10,
+        9,
+        11,
+        14
+      ]
+    },
+    "conv4": {
+      "L1_filter_weight_sum": [
+        13.10075951,
+        12.88921642,
+        6.01889133,
+        11.74244022,
+        11.76669216,
+        0.00217227,
+        12.96233654,
+        11.14710331,
+        13.79030418,
+        0.03870464,
+        15.26289749,
+        10.76403999,
+        9.7265892,
+        3.89327359,
+        4.74982309,
+        11.35663509,
+        12.39582348,
+        5.30621386
+      ],
+      "ranking_best_first_zero_based": [
+        10,
+        8,
+        0,
+        6,
+        1,
+        16,
+        4,
+        3,
+        15,
+        7,
+        11,
+        12,
+        2,
+        17,
+        14,
+        13,
+        9,
+        5
+      ]
+    }
+  },
+  "cautions": [
+    "MAC estimate measures CNN mathematical operations, not measured FPGA cycles or fps",
+    "L1 filter ranking is a heuristic, not direct measure of accuracy importance",
+    "Actual channel counts must be reflected in RTL loops/BRAM layout to yield hardware speedup",
+    "No fine-tuning, structured candidate validation or TEST inference implied"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "EXPERIMENTAL_FLOAT32_RETRAIN_NOT_INT8_NOT_FPGA",
+  "dataset": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\datasets\\datasets\\processed\\roboflow_v10_uav96_4tiles_PROVISIONAL_V2",
+  "data_policy": "Roboflow V10 only",
+  "original_model_sha256": "f81e7b5ee9dafd3ac6b22373633746d98e02ff5f7212c708b6fb3b6a9b1cec63",
+  "arch": "6-10-14-14 5x24x24",
+  "preprocessing": "grayscale /255; 96x96",
+  "bbox_contract": "24x24 grid offset sigmoid/absolute width-height sigmoid",
+  "objective": "Script26 rank_ce + 0.75 pos BCE + 1.40 hardest48 neg BCE + 2.0 positive cell SmoothL1 logit bbox",
+  "train_sampling": "65% positive / 35% negative; TRAIN only",
+  "epochs": 8,
+  "batch_size": 16,
+  "lr": 0.0001,
+  "seed": 2026,
+  "device": "cpu",
+  "test_evaluated": false,
+  "fpga_deployed": false,
+  "validation_selection": "highest VAL AP50; monitor VAL negative FP and positive localization, not deployment approval"
+}

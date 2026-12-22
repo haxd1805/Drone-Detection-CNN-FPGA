@@ -1,0 +1,41 @@
+{
+  "status": "STEP21_POSTTEST_AUDITED_NO_TEST_RERUN",
+  "result_path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_one_time_test_step20\\20261027_173958_731192\\test_result_step20.json",
+  "result_sha256": "2bd3f9f8ce92cb677f534a446ba48e71635c7215d33107f764091a239d91acf6",
+  "claim_path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_one_time_test_step20\\.step20_one_time_test_claim.json",
+  "claim_sha256": "bd70fd6e4c2d76a12efcf4bc6f930baf790a8a45abe7b77733c0feb4b75d0fed",
+  "step19_protocol_path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_locked_test_protocol_step19\\20261027_172329_451726\\locked_test_protocol_step19.json",
+  "step19_protocol_sha256": "22f5241386498b4b850022a99fe8c92a5f674d6974ab828fa412261d91918b63",
+  "step4_float32_sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960",
+  "step20_script_sha256": "26e0be633012cc5d2843ea95b09d1bedfdabdd131a7e92f77cdfd4da8b46304c",
+  "manifest_sha256": "c432290980928f963c80172e866cc8df5d652da4742ad2af80ea950879c1022d",
+  "test_evaluated_once": true,
+  "rerun_forbidden": true,
+  "test_tuning_forbidden": true,
+  "test_tiles": 93,
+  "categories": {
+    "POS_LOCALIZED": 67,
+    "POS_WRONG_BOX": 9,
+    "POS_LOW_SCORE": 1,
+    "NEG_FP": 10,
+    "NEG_TN": 6
+  },
+  "checked_metrics": {
+    "tp": 67,
+    "fp": 19,
+    "fn": 10,
+    "tn": 6,
+    "precision": 0.7790697674418605,
+    "recall": 0.8701298701298701,
+    "f1": 0.8220858895705522,
+    "ap50_reported_not_recomputed": 0.797011067420381,
+    "gt_top1": 45,
+    "negative_fp_rate": 0.625,
+    "positive_localization_rate": 0.8701298701298701
+  },
+  "ap50_not_independently_recomputed_without_predictions": true,
+  "next_stage": "TRAIN-only calibration/FPGA INT8 golden bit-exact protocol; no TEST reuse",
+  "no_test_image_or_label_opened_by_step21": true,
+  "no_weights_or_baseline_modified": true,
+  "created_utc": "2026-10-27T10:52:26.061406+00:00"
+}

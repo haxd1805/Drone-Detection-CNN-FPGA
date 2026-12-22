@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "precision50": 0.7238805970149254,
+    "recall50": 0.8220338983050848,
+    "f1_50": 0.7698412698412699,
+    "ap50": 0.687171422955004,
+    "positive_tiles": 118,
+    "negative_tiles": 24,
+    "num_gt": 118,
+    "gt_top1": 47,
+    "gt_top5": 108,
+    "median_gt_rank": 2.0,
+    "median_obj_pos": 0.9919044375419617,
+    "median_obj_neg": 0.8216197490692139,
+    "tp": 97,
+    "fp": 37,
+    "fn": 21,
+    "loss": 2.4995431685951393,
+    "rank_ce": 1.5877615163024044
+  },
+  "categories": {
+    "localized": 97,
+    "wrong_or_missed": 21,
+    "negative_fp": 16,
+    "negative_tn": 8
+  }
+}

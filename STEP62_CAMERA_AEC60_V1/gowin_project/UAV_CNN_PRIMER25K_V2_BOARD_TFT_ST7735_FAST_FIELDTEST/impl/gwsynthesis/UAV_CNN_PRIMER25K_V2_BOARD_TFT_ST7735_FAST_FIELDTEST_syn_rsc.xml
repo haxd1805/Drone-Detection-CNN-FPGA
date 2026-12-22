@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="uav_cam85_c47_board_stage_v6" Register="167" Alu="15" Lut="106" T_Register="3136(167)" T_Alu="1003(15)" T_Lut="5722(106)" T_MULTALU27X18="1(0)" T_MULT12X12="8(0)" T_MULT27X36="1(0)" T_Bsram="43(0)">
+ <SubModule name="u_pll"/>
+ <SubModule name="u_cam_control" Register="1" Lut="1" T_Register="166(1)" T_Lut="560(1)" T_MULTALU27X18="1(0)">
+  <SubModule name="u_power_seq" Register="27" Lut="58" T_Register="27(27)" T_Lut="58(58)"/>
+  <SubModule name="u_init_ctrl" Register="59" Lut="158" MULTALU27X18="1" T_Register="138(59)" T_Lut="501(158)" T_MULTALU27X18="1(1)">
+   <SubModule name="u_table" Lut="198" T_Lut="198(198)"/>
+   <SubModule name="u_sccb" Register="79" Lut="145" T_Register="79(79)" T_Lut="145(145)"/>
+  </SubModule>
+ </SubModule>
+ <SubModule name="u_core" Lut="42" T_Register="1300(0)" T_Alu="807(0)" T_Lut="3237(42)" T_MULT12X12="8(0)" T_MULT27X36="1(0)" T_Bsram="43(0)">
+  <SubModule name="cam" Register="105" Alu="46" Lut="173" Bsram="17" T_Register="105(105)" T_Alu="46(46)" T_Lut="173(173)" T_Bsram="17(17)"/>
+  <SubModule name="arbiter" Register="7" Lut="17" T_Register="45(7)" T_Alu="21(0)" T_Lut="70(17)">
+   <SubModule name="u_tile_reader" Register="38" Lut="53" T_Register="38(38)" T_Alu="21(0)" T_Lut="53(53)">
+    <SubModule name="u_map" Alu="21" T_Alu="21(21)"/>
+   </SubModule>
+  </SubModule>
+  <SubModule name="adapter" Register="22" Alu="14" Lut="50" T_Register="22(22)" T_Alu="14(14)" T_Lut="50(50)"/>
+  <SubModule name="cnn" Register="300" Alu="421" Lut="1381" MULT12X12="4" MULT27X36="1" T_Register="431(300)" T_Alu="421(421)" T_Lut="1389(1381)" T_MULT12X12="4(4)" T_MULT27X36="1(1)" T_Bsram="21(0)">
+   <SubModule name="u_c1_rom" Register="32" Lut="2" T_Register="32(32)" T_Lut="2(2)"/>
+   <SubModule name="u_c2_rom" Lut="1" Bsram="1" T_Lut="1(1)" T_Bsram="1(1)"/>
+   <SubModule name="u_c3_rom" Register="33" Lut="1" Bsram="2" T_Register="33(33)" T_Lut="1(1)" T_Bsram="2(2)"/>
+   <SubModule name="u_c4_rom" Register="33" Lut="1" T_Register="33(33)" T_Lut="1(1)"/>
+   <SubModule name="u_hd_rom" Register="33" Lut="1" Bsram="2" T_Register="33(33)" T_Lut="1(1)" T_Bsram="2(2)"/>
+   <SubModule name="u_bank_a" Lut="1" Bsram="8" T_Lut="1(1)" T_Bsram="8(8)"/>
+   <SubModule name="u_bank_b" Lut="1" Bsram="8" T_Lut="1(1)" T_Bsram="8(8)"/>
+  </SubModule>
+  <SubModule name="argmax" Register="93" Alu="8" Lut="110" T_Register="93(93)" T_Alu="8(8)" T_Lut="110(110)"/>
+  <SubModule name="bbox" Register="189" Alu="114" Lut="837" MULT12X12="4" Bsram="5" T_Register="189(189)" T_Alu="114(114)" T_Lut="837(837)" T_MULT12X12="4(4)" T_Bsram="5(5)"/>
+  <SubModule name="nms" Register="394" Alu="183" Lut="483" T_Register="394(394)" T_Alu="183(183)" T_Lut="483(483)"/>
+  <SubModule name="scheduler" Register="17" Lut="77" T_Register="17(17)" T_Lut="77(77)"/>
+  <SubModule name="ack_guard" Register="4" Lut="6" T_Register="4(4)" T_Lut="6(6)"/>
+ </SubModule>
+ <SubModule name="u_snapshot" Register="86" Alu="31" Lut="167" T_Register="116(86)" T_Alu="31(31)" T_Lut="213(167)">
+  <SubModule name="tx" Register="30" Lut="46" T_Register="30(30)" T_Lut="46(46)"/>
+ </SubModule>
+ <SubModule name="u_tft" Register="173" Alu="123" Lut="417" T_Register="173(173)" T_Alu="123(123)" T_Lut="417(417)"/>
+ <SubModule name="u_frame_uart" Register="1214" Alu="27" Lut="1189" T_Register="1214(1214)" T_Alu="27(27)" T_Lut="1189(1189)"/>
+</Module>

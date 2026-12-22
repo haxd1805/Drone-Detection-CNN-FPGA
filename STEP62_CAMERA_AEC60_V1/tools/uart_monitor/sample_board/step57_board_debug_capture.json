@@ -1,0 +1,129 @@
+{
+  "build": "STEP57_STEP51_HARDWARE_NMS_UART_TRACE_20261030",
+  "capture_sha256": "10a1ab2bf235abcf54daf840757f3ffae21b5c510b7208b7fb74b69af8488706",
+  "capture_sum32": 3234492,
+  "debug_Q": "Q=F41110:1F8421F522F1DE4320512E1F8421F522F1DE4320512E:0F8421F522F000000000000000000000000000000000",
+  "decoded_Q": {
+    "cand_pulses": 4,
+    "candidates": [
+      {
+        "box": [
+          66,
+          31,
+          82,
+          47
+        ],
+        "detected": 1,
+        "score_q8": 248,
+        "tile": 0
+      },
+      {
+        "box": [
+          67,
+          32,
+          81,
+          46
+        ],
+        "detected": 1,
+        "score_q8": 222,
+        "tile": 1
+      },
+      {
+        "box": [
+          66,
+          31,
+          82,
+          47
+        ],
+        "detected": 1,
+        "score_q8": 248,
+        "tile": 2
+      },
+      {
+        "box": [
+          67,
+          32,
+          81,
+          46
+        ],
+        "detected": 1,
+        "score_q8": 222,
+        "tile": 3
+      }
+    ],
+    "latched_count": 1,
+    "mask": 15,
+    "race": 0,
+    "result_edges": 1,
+    "result_pulses": 1,
+    "results": [
+      {
+        "box": [
+          66,
+          31,
+          82,
+          47
+        ],
+        "score_q8": 248,
+        "tile": 0
+      },
+      {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "score_q8": 0,
+        "tile": 0
+      },
+      {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "score_q8": 0,
+        "tile": 0
+      },
+      {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "score_q8": 0,
+        "tile": 0
+      }
+    ]
+  },
+  "fpga_board_debug_capture": true,
+  "legacy_F": "F=0000 D=1 C=1 T=0 S=F8 X1=42 Y1=1F X2=52 Y2=2F E=0 L=0",
+  "legacy_count": 1,
+  "pc_reference_not_run": true,
+  "q_latched_count_matches_F": true,
+  "tiles": [
+    {
+      "sha256": "b7fc6cefc6dc001b72db6a12c8724a1a29d4fe884af6575955feba6bc4067185",
+      "sum32": 1930244,
+      "tile": 0
+    },
+    {
+      "sha256": "6f2641967598c84fd97ac554f5ce271fbc8c9a2287bd415ff08782b5b0a56b96",
+      "sum32": 1751450,
+      "tile": 1
+    },
+    {
+      "sha256": "f18bdcd0fba190b689162eecece03ee40814da8da75d88111dfd4a3533278f2e",
+      "sum32": 1673021,
+      "tile": 2
+    },
+    {
+      "sha256": "1be1d43df10665cb41d4f6a6e29afab628fdbf002cc0fc10690e9c8a525d53f1",
+      "sum32": 1512953,
+      "tile": 3
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5A-25A" pn="GW5A-LV25MG121NC1/I0">gw5a25a-002</Device>
+    <FileList>
+        <File path="src/uav_pll_50_to_75mhz.v" type="file.verilog" enable="1"/>
+        <File path="src/cnn_head_argmax_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/ov5640_control_top_v4.v" type="file.verilog" enable="1"/>
+        <File path="src/ov5640_gray_capture_banked_v85_box4x4.v" type="file.verilog" enable="1"/>
+        <File path="src/ov5640_init_ctrl_v4.v" type="file.verilog" enable="1"/>
+        <File path="src/ov5640_init_table_v83.v" type="file.verilog" enable="1"/>
+        <File path="src/ov5640_power_seq_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/ov5640_sccb_master_v4.v" type="file.verilog" enable="1"/>
+        <File path="src/uart_cam85_frame_diag_tx_v5.v" type="file.verilog" enable="1"/>
+        <File path="src/tft_st7735_cam_bbox_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_c47_bbox_decoder_contract05_v1_1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_c47_four_tile_nms_pipelined_v1_3.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_cam85_c47_board_stage_v6.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_cam85_c47_core_snapshot_v6.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_cam85_c47_hw_fsm_candidate_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_cam85_cnn_ack_guard_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_cam85_uart_tile_share_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_cnn_pingpong_4mac_packed_moderate_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_tile96_addr_map_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_tile96_reader_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_tile96_to_cnn_c47_input_v1.v" type="file.verilog" enable="1"/>
+        <File path="src/uav_cam85_c47_board_stage_v1.cst" type="file.cst" enable="1"/>
+        <File path="src/uav_cam85_c47_board_stage_v1.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>

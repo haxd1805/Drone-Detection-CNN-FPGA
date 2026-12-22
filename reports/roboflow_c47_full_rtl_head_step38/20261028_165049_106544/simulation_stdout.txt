@@ -1,0 +1,7 @@
+[VECTOR_BEGIN] index=1 name=rf_cff952e8eebaab_t3
+[RTL_PROGRESS] vector=1 cycles=1000000 layer=1 state=4
+[RTL_PROGRESS] vector=1 cycles=2000000 layer=2 state=5
+[RTL_DONE] vector=1 cycles=2877124
+[RTL_HEAD_CAPTURED] vector=1 bytes=2880
+[STEP38_END_CAPTURE] vectors=1
+step38_head_tb.v:53: $finish called at 28892380000 (1ps)

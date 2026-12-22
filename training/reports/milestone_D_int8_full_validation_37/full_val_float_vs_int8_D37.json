@@ -1,0 +1,95 @@
+{
+  "status": "FULL_VALIDATION_PC_INT8_REFERENCE_NOT_RTL_BIT_EXACT",
+  "source": "Frozen Script36 INT8_Q24_PARAMETERS_PC_ONLY_NOT_HEX.npz; NO recalibration",
+  "moderate_channels": [
+    6,
+    10,
+    14,
+    14
+  ],
+  "checkpoint_epoch": 17,
+  "checkpoint_sha256": "f81e7b5ee9dafd3ac6b22373633746d98e02ff5f7212c708b6fb3b6a9b1cec63",
+  "calibration_train_tiles": 64,
+  "validation_tiles": 142,
+  "validation_positive_tiles": 118,
+  "validation_negative_tiles": 24,
+  "test_inferred": false,
+  "rtl_modified": false,
+  "hex_exported": false,
+  "evaluation_confidence_threshold": 0.5,
+  "evaluation_iou_threshold": 0.5,
+  "float_val": {
+    "ap50": 0.687171422955004,
+    "f1_50": 0.7698412698412699,
+    "precision50": 0.7238805970149254,
+    "recall50": 0.8220338983050848,
+    "tp": 97,
+    "fp": 37,
+    "fn": 21,
+    "gt": 118,
+    "count": 142
+  },
+  "int8_val": {
+    "ap50": 0.6749539488970829,
+    "f1_50": 0.753968253968254,
+    "precision50": 0.7089552238805971,
+    "recall50": 0.8050847457627118,
+    "tp": 95,
+    "fp": 39,
+    "fn": 23,
+    "gt": 118,
+    "count": 142
+  },
+  "delta_int8_minus_float": {
+    "ap50": -0.012217474057921063,
+    "f1_50": -0.015873015873015928,
+    "precision50": -0.01492537313432829,
+    "recall50": -0.016949152542372947,
+    "tp": -2,
+    "fp": 2,
+    "fn": 2
+  },
+  "argmax_top1_agreement": {
+    "count": 138,
+    "total": 142,
+    "percentage": 97.1830985915493
+  },
+  "prediction_differences": {
+    "mean_abs_bbox_normalized": 0.003208918847163878,
+    "max_abs_confidence": 0.03834683952884049,
+    "mean_abs_confidence": 0.0049348747690924465,
+    "max_abs_head_logit": 2.215890884399414
+  },
+  "argmax_disagreements_first_20": [
+    {
+      "tile_name": "rf_60c3247b542cf4_t2",
+      "float_idx": 153,
+      "int8_idx": 129
+    },
+    {
+      "tile_name": "rf_7cbdf025703cd0_t4",
+      "float_idx": 420,
+      "int8_idx": 385
+    },
+    {
+      "tile_name": "rf_d816b7aa7f16fd_t2",
+      "float_idx": 251,
+      "int8_idx": 275
+    },
+    {
+      "tile_name": "rf_d816b7aa7f16fd_t4",
+      "float_idx": 107,
+      "int8_idx": 131
+    }
+  ],
+  "float_reference_AP50": 0.687171422955004,
+  "float_reference_AP50_abs_delta": 0.0,
+  "notes": [
+    "All 142 Validation tiles evaluated, no Test inference",
+    "One argmax box per tile, no 4-window full-frame fusion",
+    "The fixed calibration on 64 Train tiles is not recalibrated",
+    "Quantized head needs per-channel signed S8 decoder",
+    "No hardware bit-exact or latency proof; RTL uses legacy channels",
+    "Validation split is provisional and not source-independent certified"
+  ]
+}

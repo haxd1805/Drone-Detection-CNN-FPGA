@@ -1,0 +1,7579 @@
+{
+  "build": "A3_PC_FPGA_FROZEN_V1",
+  "mode": "both",
+  "compared_frames": 28,
+  "compared_tiles": 112,
+  "mismatched_tiles": 0,
+  "board_and_PC_candidates_compared": true,
+  "fp32_checkpoint_loaded": true,
+  "note": "Identical tile inputs. Candidate agreement is before NMS. FP32 predictions are continuous, not RTL bit-exact.",
+  "model_files": {
+    "npz": {
+      "path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\reports\\roboflow_c47_step4_int8_train_calibration_step24b\\20261027_232215_333272\\INT8_Q24_PARAMETERS_STEP24_PC_ONLY_NOT_HEX.npz",
+      "sha256": "9f86cbbe6b8499a36ad9de5b9937fd9f56dfa138e6e5bd4d66bb738864208444"
+    },
+    "numeric": {
+      "path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\training\\baseline_from_V6_1\\scripts\\36_calibrate_moderate_int8_q24_v1.py",
+      "sha256": "5945731795bbdf549135504036bce72b0efc3f08c9cc82d8391cb0d6cf6d5232"
+    },
+    "step44": {
+      "path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\tools\\step44_replay_v6_camera_step4_int8_bbox.py",
+      "sha256": "8e076978467991f8e8b7f64353b1d0d59b000b6cda1a4080c17307ad1eb16f13"
+    },
+    "checkpoint": {
+      "path": "C:\\FPGA\\Projects\\UAV_CNN_RETRAIN_V2\\training\\new_experiments\\roboflow_v10_c47_step4_hardneg_bbox_20261026_181523\\model_best_val_ap50.pth",
+      "sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960"
+    }
+  },
+  "details": [
+    {
+      "name": "01_negative_100_CAP00012",
+      "frame_sha256": "f96d96c92622d354bbc4c5ca3c4c5ecff8da9e8f96e415e8eb3134f249981a3d",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 253,
+          "box_frame": [
+            9,
+            26,
+            35,
+            50
+          ]
+        },
+        {
+          "tile": 1,
+          "score_q8": 163,
+          "box_frame": [
+            64,
+            7,
+            83,
+            28
+          ]
+        }
+      ],
+      "board_result_count": 2,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            25,
+            -8,
+            -2,
+            -38,
+            -44
+          ],
+          "cell": [
+            5,
+            9
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 253,
+            "tile": 0,
+            "box_tile": [
+              9,
+              26,
+              35,
+              50
+            ],
+            "box_frame": [
+              9,
+              26,
+              35,
+              50
+            ],
+            "lut_q8": {
+              "obj": 253,
+              "tx": 120,
+              "ty": 124,
+              "tw": 71,
+              "th": 65
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 253,
+            "box_frame": [
+              9,
+              26,
+              35,
+              50
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "f998700ae2f03a720c3399262d87b36754af006745e55deda5f87a24d393ecd9",
+          "fp32": {
+            "cell": [
+              5,
+              9
+            ],
+            "objectness": 0.9914675975972458,
+            "detected": true,
+            "box_frame_continuous": [
+              8.76951764890514,
+              25.557585116485892,
+              34.98783271832889,
+              50.410430610128515
+            ],
+            "raw_head_at_top1": [
+              4.75531530380249,
+              -0.12147396802902222,
+              -0.015992477536201477,
+              -0.9789133667945862,
+              -1.0517780780792236
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            3,
+            11,
+            -31,
+            -42,
+            -51
+          ],
+          "cell": [
+            1,
+            4
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 163,
+            "tile": 1,
+            "box_tile": [
+              0,
+              7,
+              19,
+              28
+            ],
+            "box_frame": [
+              64,
+              7,
+              83,
+              28
+            ],
+            "lut_q8": {
+              "obj": 163,
+              "tx": 138,
+              "ty": 83,
+              "tw": 66,
+              "th": 57
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 163,
+            "box_frame": [
+              64,
+              7,
+              83,
+              28
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "ea0a6f39d0515c908fea0503ef38aa7ebfb1b0f559cf61c65e426d859b0a1428",
+          "fp32": {
+            "cell": [
+              1,
+              4
+            ],
+            "objectness": 0.5782844263579265,
+            "detected": true,
+            "box_frame_continuous": [
+              64,
+              6.706548175141654,
+              82.18294180406468,
+              27.863795798216636
+            ],
+            "raw_head_at_top1": [
+              0.31573474407196045,
+              0.16116636991500854,
+              -0.7478360533714294,
+              -1.0961556434631348,
+              -1.263406753540039
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            25,
+            -8,
+            -2,
+            -38,
+            -44
+          ],
+          "cell": [
+            5,
+            3
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 253,
+            "tile": 2,
+            "box_tile": [
+              9,
+              2,
+              35,
+              26
+            ],
+            "box_frame": [
+              9,
+              26,
+              35,
+              50
+            ],
+            "lut_q8": {
+              "obj": 253,
+              "tx": 120,
+              "ty": 124,
+              "tw": 71,
+              "th": 65
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 253,
+            "box_frame": [
+              9,
+              26,
+              35,
+              50
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "002f366baba11981ba777fd3466949794b4bafa5ba6dda4bef6e17d39faab496",
+          "fp32": {
+            "cell": [
+              5,
+              3
+            ],
+            "objectness": 0.9914675975972458,
+            "detected": true,
+            "box_frame_continuous": [
+              8.76951764890514,
+              25.55758511648589,
+              34.98783271832889,
+              50.410430610128515
+            ],
+            "raw_head_at_top1": [
+              4.75531530380249,
+              -0.12147396802902222,
+              -0.015992477536201477,
+              -0.9789133667945862,
+              -1.0517780780792236
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -5,
+            28,
+            0,
+            -49,
+            -66
+          ],
+          "cell": [
+            5,
+            6
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 71,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 71,
+              "tx": 153,
+              "ty": 128,
+              "tw": 58,
+              "th": 43
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "ebcd101f5548d7e9082c1b0f41f71b44c8da65f0a027e0f62c41f9ae2d3b80e1",
+          "fp32": {
+            "cell": [
+              5,
+              6
+            ],
+            "objectness": 0.2594629773138478,
+            "detected": false,
+            "box_frame_continuous": [
+              75.79307886242323,
+              41.839508353569,
+              96.94705869093619,
+              58.10322497301422
+            ],
+            "raw_head_at_top1": [
+              -1.0487616062164307,
+              0.3743811547756195,
+              -0.028635293245315552,
+              -1.2636048793792725,
+              -1.5897880792617798
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "02_negative_100_CAP00015",
+      "frame_sha256": "e924fb406f1baa82e4e9e21931dae73b62d633869674b0ed1d440f589cfc2044",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 249,
+          "box_frame": [
+            0,
+            24,
+            29,
+            44
+          ]
+        },
+        {
+          "tile": 2,
+          "score_q8": 238,
+          "box_frame": [
+            17,
+            43,
+            37,
+            58
+          ]
+        },
+        {
+          "tile": 1,
+          "score_q8": 202,
+          "box_frame": [
+            72,
+            4,
+            100,
+            24
+          ]
+        },
+        {
+          "tile": 3,
+          "score_q8": 151,
+          "box_frame": [
+            76,
+            38,
+            97,
+            54
+          ]
+        }
+      ],
+      "board_result_count": 4,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            20,
+            47,
+            7,
+            -33,
+            -56
+          ],
+          "cell": [
+            3,
+            8
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 249,
+            "tile": 0,
+            "box_tile": [
+              0,
+              24,
+              29,
+              44
+            ],
+            "box_frame": [
+              0,
+              24,
+              29,
+              44
+            ],
+            "lut_q8": {
+              "obj": 249,
+              "tx": 169,
+              "ty": 138,
+              "tw": 78,
+              "th": 52
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 249,
+            "box_frame": [
+              0,
+              24,
+              29,
+              44
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "57c47b974989694e905e1fa56fb944132acc9ddcdebc2321e6147e07dabda572",
+          "fp32": {
+            "cell": [
+              3,
+              8
+            ],
+            "objectness": 0.9753842503446175,
+            "detected": true,
+            "box_frame_continuous": [
+              0.20784569993474555,
+              24.315589090281968,
+              29.101154520096983,
+              44.02850239979984
+            ],
+            "raw_head_at_top1": [
+              3.6794450283050537,
+              0.6794907450675964,
+              0.1724720150232315,
+              -0.8426737189292908,
+              -1.3532297611236572
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            7,
+            13,
+            -5,
+            -36,
+            -53
+          ],
+          "cell": [
+            5,
+            3
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 202,
+            "tile": 1,
+            "box_tile": [
+              8,
+              4,
+              36,
+              24
+            ],
+            "box_frame": [
+              72,
+              4,
+              100,
+              24
+            ],
+            "lut_q8": {
+              "obj": 202,
+              "tx": 139,
+              "ty": 120,
+              "tw": 74,
+              "th": 55
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 202,
+            "box_frame": [
+              72,
+              4,
+              100,
+              24
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "cc5acf41450f07100e051ec653b97f8341028c4155cff56160c0cc55adbe1608",
+          "fp32": {
+            "cell": [
+              5,
+              3
+            ],
+            "objectness": 0.7415308945999926,
+            "detected": true,
+            "box_frame_continuous": [
+              72.70067497264158,
+              3.5564461253911315,
+              99.67527110714414,
+              24.221691357865588
+            ],
+            "raw_head_at_top1": [
+              1.0539406538009644,
+              0.18852947652339935,
+              -0.1110452264547348,
+              -0.9395790696144104,
+              -1.2934882640838623
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            14,
+            40,
+            23,
+            -53,
+            -67
+          ],
+          "cell": [
+            6,
+            6
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 238,
+            "tile": 2,
+            "box_tile": [
+              17,
+              19,
+              37,
+              34
+            ],
+            "box_frame": [
+              17,
+              43,
+              37,
+              58
+            ],
+            "lut_q8": {
+              "obj": 238,
+              "tx": 163,
+              "ty": 162,
+              "tw": 53,
+              "th": 42
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 238,
+            "box_frame": [
+              17,
+              43,
+              37,
+              58
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "87ba21be02cbf89da3db4d6bf7204ad5d712d2eda2a6f18f9024f04b90377062",
+          "fp32": {
+            "cell": [
+              6,
+              6
+            ],
+            "objectness": 0.9230859644239904,
+            "detected": true,
+            "box_frame_continuous": [
+              16.65814339254467,
+              42.81434487050562,
+              36.498676333190076,
+              58.222688854676626
+            ],
+            "raw_head_at_top1": [
+              2.4850339889526367,
+              0.5953968167304993,
+              0.5306264758110046,
+              -1.3451024293899536,
+              -1.6544859409332275
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            2,
+            28,
+            10,
+            -51,
+            -66
+          ],
+          "cell": [
+            5,
+            5
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 151,
+            "tile": 3,
+            "box_tile": [
+              12,
+              14,
+              33,
+              30
+            ],
+            "box_frame": [
+              76,
+              38,
+              97,
+              54
+            ],
+            "lut_q8": {
+              "obj": 151,
+              "tx": 153,
+              "ty": 143,
+              "tw": 56,
+              "th": 43
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 151,
+            "box_frame": [
+              76,
+              38,
+              97,
+              54
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "cb0d1d95e470943eb9b2fe5659767e15e120f576ced103074a293c94ee5585aa",
+          "fp32": {
+            "cell": [
+              5,
+              5
+            ],
+            "objectness": 0.5470703484193763,
+            "detected": true,
+            "box_frame_continuous": [
+              76.2338513335951,
+              38.20279484007901,
+              96.52382242264721,
+              54.1881386595141
+            ],
+            "raw_head_at_top1": [
+              0.1888405829668045,
+              0.38346779346466064,
+              0.19609269499778748,
+              -1.3167839050292969,
+              -1.6105375289916992
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "03_negative_100_CAP00044",
+      "frame_sha256": "959a6fe68b48c0f79062d60e0f04a4fcdbb8155fa358be032fe4fd0451e3bea8",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 249,
+          "box_frame": [
+            38,
+            0,
+            55,
+            14
+          ]
+        },
+        {
+          "tile": 1,
+          "score_q8": 193,
+          "box_frame": [
+            80,
+            30,
+            108,
+            52
+          ]
+        },
+        {
+          "tile": 2,
+          "score_q8": 151,
+          "box_frame": [
+            14,
+            69,
+            46,
+            94
+          ]
+        }
+      ],
+      "board_result_count": 3,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            20,
+            38,
+            39,
+            -61,
+            -74
+          ],
+          "cell": [
+            11,
+            1
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 249,
+            "tile": 0,
+            "box_tile": [
+              38,
+              0,
+              55,
+              14
+            ],
+            "box_frame": [
+              38,
+              0,
+              55,
+              14
+            ],
+            "lut_q8": {
+              "obj": 249,
+              "tx": 161,
+              "ty": 183,
+              "tw": 45,
+              "th": 36
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 249,
+            "box_frame": [
+              38,
+              0,
+              55,
+              14
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "f5b632bb1c6163e81f5a54b5f88b7e8617a82333c22b882272d0a1d2a9bbf3ea",
+          "fp32": {
+            "cell": [
+              11,
+              1
+            ],
+            "objectness": 0.9771643015610024,
+            "detected": true,
+            "box_frame_continuous": [
+              38.133632612040046,
+              0.08004664181597931,
+              54.9400853545345,
+              13.643680431379941
+            ],
+            "raw_head_at_top1": [
+              3.7563297748565674,
+              0.5503411889076233,
+              0.9220807552337646,
+              -1.550131916999817,
+              -1.80463445186615
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            6,
+            10,
+            -32,
+            -34,
+            -50
+          ],
+          "cell": [
+            7,
+            10
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 193,
+            "tile": 1,
+            "box_tile": [
+              16,
+              30,
+              44,
+              52
+            ],
+            "box_frame": [
+              80,
+              30,
+              108,
+              52
+            ],
+            "lut_q8": {
+              "obj": 193,
+              "tx": 137,
+              "ty": 81,
+              "tw": 76,
+              "th": 58
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 193,
+            "box_frame": [
+              80,
+              30,
+              108,
+              52
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "25fb93ac6371a2376b7441304f4fdc191448909dd298ba8b7f3fca05314094df",
+          "fp32": {
+            "cell": [
+              7,
+              10
+            ],
+            "objectness": 0.7246526641146495,
+            "detected": true,
+            "box_frame_continuous": [
+              80.01670579808793,
+              30.391750566504797,
+              108.28732883583056,
+              52.16039492317867
+            ],
+            "raw_head_at_top1": [
+              0.9676591157913208,
+              0.15231108665466309,
+              -0.7582874894142151,
+              -0.8736968040466309,
+              -1.2267160415649414
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            2,
+            7,
+            -33,
+            -28,
+            -43
+          ],
+          "cell": [
+            7,
+            14
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 151,
+            "tile": 2,
+            "box_tile": [
+              14,
+              45,
+              46,
+              70
+            ],
+            "box_frame": [
+              14,
+              69,
+              46,
+              94
+            ],
+            "lut_q8": {
+              "obj": 151,
+              "tx": 134,
+              "ty": 80,
+              "tw": 85,
+              "th": 66
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 151,
+            "box_frame": [
+              14,
+              69,
+              46,
+              94
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "e7c550762eb20a2d7fdd9aea3dfbd9f3fbbe701aa39b50b3774b19e8648d52bd",
+          "fp32": {
+            "cell": [
+              7,
+              14
+            ],
+            "objectness": 0.5378099756498311,
+            "detected": true,
+            "box_frame_continuous": [
+              14.345943710673861,
+              68.85265800968084,
+              45.86872413847243,
+              93.59943003244835
+            ],
+            "raw_head_at_top1": [
+              0.15152917802333832,
+              0.1074371486902237,
+              -0.8164817094802856,
+              -0.7156015038490295,
+              -1.0575450658798218
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            6,
+            10,
+            -32,
+            -34,
+            -50
+          ],
+          "cell": [
+            7,
+            4
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 193,
+            "tile": 3,
+            "box_tile": [
+              16,
+              6,
+              44,
+              28
+            ],
+            "box_frame": [
+              80,
+              30,
+              108,
+              52
+            ],
+            "lut_q8": {
+              "obj": 193,
+              "tx": 137,
+              "ty": 81,
+              "tw": 76,
+              "th": 58
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 193,
+            "box_frame": [
+              80,
+              30,
+              108,
+              52
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "ab2fbdb670cb6ea80382f4188e6b732ed353ce0799c2d54137885993726cc5a5",
+          "fp32": {
+            "cell": [
+              7,
+              4
+            ],
+            "objectness": 0.7246526641146495,
+            "detected": true,
+            "box_frame_continuous": [
+              80.01670579808793,
+              30.391750566504797,
+              108.28732883583056,
+              52.16039492317867
+            ],
+            "raw_head_at_top1": [
+              0.9676591157913208,
+              0.15231108665466309,
+              -0.7582874894142151,
+              -0.8736968040466309,
+              -1.2267160415649414
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "04_negative_100_CAP00026",
+      "frame_sha256": "5cf1d0d30967704c8f62710f9461af3b7f91f8e05b21af04bd530131d62ff5b7",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 1,
+          "score_q8": 248,
+          "box_frame": [
+            82,
+            60,
+            107,
+            79
+          ]
+        },
+        {
+          "tile": 0,
+          "score_q8": 209,
+          "box_frame": [
+            56,
+            29,
+            83,
+            55
+          ]
+        }
+      ],
+      "board_result_count": 2,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            8,
+            -6,
+            4,
+            -37,
+            -42
+          ],
+          "cell": [
+            17,
+            10
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 209,
+            "tile": 0,
+            "box_tile": [
+              56,
+              29,
+              83,
+              55
+            ],
+            "box_frame": [
+              56,
+              29,
+              83,
+              55
+            ],
+            "lut_q8": {
+              "obj": 209,
+              "tx": 122,
+              "ty": 134,
+              "tw": 72,
+              "th": 68
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 209,
+            "box_frame": [
+              56,
+              29,
+              83,
+              55
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "336d84bc431dda686eb44ffe5ce5e26d1048ed93f0a79c9e26a5f2afa5706676",
+          "fp32": {
+            "cell": [
+              17,
+              10
+            ],
+            "objectness": 0.8155566858404476,
+            "detected": true,
+            "box_frame_continuous": [
+              56.3639530969201,
+              29.41198134548489,
+              83.45482555345448,
+              54.770667898206455
+            ],
+            "raw_head_at_top1": [
+              1.486528754234314,
+              -0.09067274630069733,
+              0.09138817340135574,
+              -0.9335917830467224,
+              -1.0244938135147095
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            19,
+            29,
+            -30,
+            -42,
+            -58
+          ],
+          "cell": [
+            7,
+            17
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 248,
+            "tile": 1,
+            "box_tile": [
+              18,
+              60,
+              43,
+              79
+            ],
+            "box_frame": [
+              82,
+              60,
+              107,
+              79
+            ],
+            "lut_q8": {
+              "obj": 248,
+              "tx": 154,
+              "ty": 84,
+              "tw": 66,
+              "th": 50
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 248,
+            "box_frame": [
+              82,
+              60,
+              107,
+              79
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "7eacecf64ba751336c37601bfb852f309bad6451c86766f2a52ad89c9419a3e8",
+          "fp32": {
+            "cell": [
+              7,
+              17
+            ],
+            "objectness": 0.9721757893672561,
+            "detected": true,
+            "box_frame_continuous": [
+              82.31042424683433,
+              59.90531391213693,
+              106.5074022055691,
+              78.67050460151864
+            ],
+            "raw_head_at_top1": [
+              3.5536301136016846,
+              0.4147584140300751,
+              -0.7446996569633484,
+              -1.0876988172531128,
+              -1.414846658706665
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            8,
+            -6,
+            4,
+            -37,
+            -42
+          ],
+          "cell": [
+            17,
+            4
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 209,
+            "tile": 2,
+            "box_tile": [
+              56,
+              5,
+              83,
+              31
+            ],
+            "box_frame": [
+              56,
+              29,
+              83,
+              55
+            ],
+            "lut_q8": {
+              "obj": 209,
+              "tx": 122,
+              "ty": 134,
+              "tw": 72,
+              "th": 68
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 209,
+            "box_frame": [
+              56,
+              29,
+              83,
+              55
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "1a52f2b8df3b688e112f9513afa70c4fcfe7debcf6d5612ed8135bc5048f7cec",
+          "fp32": {
+            "cell": [
+              17,
+              4
+            ],
+            "objectness": 0.8155566858404476,
+            "detected": true,
+            "box_frame_continuous": [
+              56.3639530969201,
+              29.411981345484897,
+              83.45482555345448,
+              54.770667898206455
+            ],
+            "raw_head_at_top1": [
+              1.486528754234314,
+              -0.09067274630069733,
+              0.09138817340135574,
+              -0.9335917830467224,
+              -1.0244938135147095
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            19,
+            29,
+            -30,
+            -42,
+            -58
+          ],
+          "cell": [
+            7,
+            11
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 248,
+            "tile": 3,
+            "box_tile": [
+              18,
+              36,
+              43,
+              55
+            ],
+            "box_frame": [
+              82,
+              60,
+              107,
+              79
+            ],
+            "lut_q8": {
+              "obj": 248,
+              "tx": 154,
+              "ty": 84,
+              "tw": 66,
+              "th": 50
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 248,
+            "box_frame": [
+              82,
+              60,
+              107,
+              79
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "765db3bbdce7b3cab5aac7852b580e8f8a18996441fd5019ec7ed051889d7b8b",
+          "fp32": {
+            "cell": [
+              7,
+              11
+            ],
+            "objectness": 0.9721757893672561,
+            "detected": true,
+            "box_frame_continuous": [
+              82.31042424683433,
+              59.90531391213693,
+              106.5074022055691,
+              78.67050460151864
+            ],
+            "raw_head_at_top1": [
+              3.5536301136016846,
+              0.4147584140300751,
+              -0.7446996569633484,
+              -1.0876988172531128,
+              -1.414846658706665
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "05_negative_100_CAP00002",
+      "frame_sha256": "e9383d7d9e17d237bf817ef559a7cabfddaff0a4f878b9bee58d8d0ddfa949fd",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 1,
+          "score_q8": 245,
+          "box_frame": [
+            127,
+            53,
+            150,
+            70
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -23,
+            12,
+            -44,
+            -41,
+            -50
+          ],
+          "cell": [
+            4,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 138,
+              "ty": 66,
+              "tw": 67,
+              "th": 58
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "425cfd88e0c87198f46c43f6d00f3606f15ac0d3aee0f98eeb8f0d4944d31a72",
+          "fp32": {
+            "cell": [
+              4,
+              3
+            ],
+            "objectness": 0.010176134934184126,
+            "detected": false,
+            "box_frame_continuous": [
+              5.794140756942541,
+              2.2036748110234683,
+              30.538443007373502,
+              23.914537662743207
+            ],
+            "raw_head_at_top1": [
+              -4.577481746673584,
+              0.16667668521404266,
+              -1.0212881565093994,
+              -1.057679533958435,
+              -1.2301520109176636
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            17,
+            28,
+            -21,
+            -45,
+            -62
+          ],
+          "cell": [
+            18,
+            15
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 245,
+            "tile": 1,
+            "box_tile": [
+              63,
+              53,
+              86,
+              70
+            ],
+            "box_frame": [
+              127,
+              53,
+              150,
+              70
+            ],
+            "lut_q8": {
+              "obj": 245,
+              "tx": 153,
+              "ty": 96,
+              "tw": 62,
+              "th": 46
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 245,
+            "box_frame": [
+              127,
+              53,
+              150,
+              70
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "829cdf3eddd2cbb44dcca71a6313a5ac51743195260dbcdab5bb20017ac6cb09",
+          "fp32": {
+            "cell": [
+              18,
+              15
+            ],
+            "objectness": 0.9509865526361803,
+            "detected": true,
+            "box_frame_continuous": [
+              126.85297581549446,
+              52.88642116254353,
+              149.98350369904142,
+              70.09292989593035
+            ],
+            "raw_head_at_top1": [
+              2.965405225753784,
+              0.42450159788131714,
+              -0.5218536853790283,
+              -1.1475164890289307,
+              -1.5215426683425903
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -32,
+            21,
+            -19,
+            -29,
+            -34
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 147,
+              "ty": 99,
+              "tw": 83,
+              "th": 78
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "8a50f5f099875e3c1fa656bbcf0f3e7d6091d41bb2f71061e43ed00d8b6d163c",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.0021204644436976167,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              17.884684245676127,
+              39.95909083400657
+            ],
+            "raw_head_at_top1": [
+              -6.153997421264648,
+              0.2784148156642914,
+              -0.46261847019195557,
+              -0.7301227450370789,
+              -0.8459458947181702
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            17,
+            28,
+            -21,
+            -45,
+            -62
+          ],
+          "cell": [
+            18,
+            9
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 245,
+            "tile": 3,
+            "box_tile": [
+              63,
+              29,
+              86,
+              46
+            ],
+            "box_frame": [
+              127,
+              53,
+              150,
+              70
+            ],
+            "lut_q8": {
+              "obj": 245,
+              "tx": 153,
+              "ty": 96,
+              "tw": 62,
+              "th": 46
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 245,
+            "box_frame": [
+              127,
+              53,
+              150,
+              70
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "cf5b86b64ce84879c7b10e8583814ce9f93ab095813e7d5b99f8927a02ac0416",
+          "fp32": {
+            "cell": [
+              18,
+              9
+            ],
+            "objectness": 0.9509865526361803,
+            "detected": true,
+            "box_frame_continuous": [
+              126.85297581549446,
+              52.88642116254353,
+              149.98350369904142,
+              70.09292989593035
+            ],
+            "raw_head_at_top1": [
+              2.965405225753784,
+              0.42450159788131714,
+              -0.5218536853790283,
+              -1.1475164890289307,
+              -1.5215426683425903
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "06_negative_100_CAP00017",
+      "frame_sha256": "81aba875a5338844ae249a08b03c7f756cd112fb4b51cb520aa3da3587b0a15d",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 151,
+          "box_frame": [
+            75,
+            64,
+            95,
+            83
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            2,
+            10,
+            -15,
+            -46,
+            -59
+          ],
+          "cell": [
+            21,
+            18
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 151,
+            "tile": 0,
+            "box_tile": [
+              75,
+              64,
+              95,
+              83
+            ],
+            "box_frame": [
+              75,
+              64,
+              95,
+              83
+            ],
+            "lut_q8": {
+              "obj": 151,
+              "tx": 137,
+              "ty": 105,
+              "tw": 61,
+              "th": 49
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 151,
+            "box_frame": [
+              75,
+              64,
+              95,
+              83
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "93a043356669f23ee8990a8468f0fe00fc086bfba46ae7d273269b876cab4c24",
+          "fp32": {
+            "cell": [
+              21,
+              18
+            ],
+            "objectness": 0.5879902661729789,
+            "detected": true,
+            "box_frame_continuous": [
+              74.84836172375775,
+              64.46657934373253,
+              95,
+              82.83013770363961
+            ],
+            "raw_head_at_top1": [
+              0.3556634187698364,
+              0.14590568840503693,
+              -0.3553336262702942,
+              -1.178288221359253,
+              -1.4416687488555908
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            1,
+            9,
+            -14,
+            -50,
+            -60
+          ],
+          "cell": [
+            5,
+            18
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 140,
+            "tile": 1,
+            "box_tile": [
+              11,
+              65,
+              33,
+              83
+            ],
+            "box_frame": [
+              75,
+              65,
+              97,
+              83
+            ],
+            "lut_q8": {
+              "obj": 140,
+              "tx": 136,
+              "ty": 106,
+              "tw": 57,
+              "th": 48
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 140,
+            "box_frame": [
+              75,
+              65,
+              97,
+              83
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "4ed22a34f43c6b24cdb4e96aba6c3aa3033fe5aa6788049196a994c1994818dd",
+          "fp32": {
+            "cell": [
+              5,
+              18
+            ],
+            "objectness": 0.5283117333738198,
+            "detected": true,
+            "box_frame_continuous": [
+              75.49301448138029,
+              64.66821971253425,
+              96.7649932745471,
+              82.67737081899229
+            ],
+            "raw_head_at_top1": [
+              0.1133681982755661,
+              0.12918323278427124,
+              -0.3301718235015869,
+              -1.2564644813537598,
+              -1.4657114744186401
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            2,
+            10,
+            -15,
+            -46,
+            -59
+          ],
+          "cell": [
+            21,
+            12
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 151,
+            "tile": 2,
+            "box_tile": [
+              75,
+              40,
+              95,
+              59
+            ],
+            "box_frame": [
+              75,
+              64,
+              95,
+              83
+            ],
+            "lut_q8": {
+              "obj": 151,
+              "tx": 137,
+              "ty": 105,
+              "tw": 61,
+              "th": 49
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 151,
+            "box_frame": [
+              75,
+              64,
+              95,
+              83
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "6a7d41404050688a9e4e8f8b45b3ef9b16e99b13f781d761df9ff95b4a25c51b",
+          "fp32": {
+            "cell": [
+              21,
+              12
+            ],
+            "objectness": 0.5879902661729789,
+            "detected": true,
+            "box_frame_continuous": [
+              74.84836172375775,
+              64.46657934373252,
+              95,
+              82.8301377036396
+            ],
+            "raw_head_at_top1": [
+              0.3556634187698364,
+              0.14590568840503693,
+              -0.3553336262702942,
+              -1.178288221359253,
+              -1.4416687488555908
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            1,
+            9,
+            -14,
+            -50,
+            -60
+          ],
+          "cell": [
+            5,
+            12
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 140,
+            "tile": 3,
+            "box_tile": [
+              11,
+              41,
+              33,
+              59
+            ],
+            "box_frame": [
+              75,
+              65,
+              97,
+              83
+            ],
+            "lut_q8": {
+              "obj": 140,
+              "tx": 136,
+              "ty": 106,
+              "tw": 57,
+              "th": 48
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 140,
+            "box_frame": [
+              75,
+              65,
+              97,
+              83
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "8a56219981b8bdc13198f1a5ecf9deb4fd2eec4b368825b1559c29742e3e8b5a",
+          "fp32": {
+            "cell": [
+              5,
+              12
+            ],
+            "objectness": 0.5283117333738198,
+            "detected": true,
+            "box_frame_continuous": [
+              75.49301448138029,
+              64.66821971253427,
+              96.7649932745471,
+              82.6773708189923
+            ],
+            "raw_head_at_top1": [
+              0.1133681982755661,
+              0.12918323278427124,
+              -0.3301718235015869,
+              -1.2564644813537598,
+              -1.4657114744186401
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "07_negative_100_CAP00051",
+      "frame_sha256": "8123eca42cd75e7513761cfeed3ce9ecc944520a2c09afdb30368d56b1e22115",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 1,
+          "score_q8": 151,
+          "box_frame": [
+            107,
+            41,
+            130,
+            57
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -29,
+            21,
+            -14,
+            -27,
+            -32
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 147,
+              "ty": 106,
+              "tw": 86,
+              "th": 80
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "12b9f0ec52c2ba01b7ed7d9567b107480cc42ec5e2b3f458610b36c0e6c92615",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.003715269685090368,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              18.281780182514996,
+              16.52590194956183
+            ],
+            "raw_head_at_top1": [
+              -5.59158182144165,
+              0.29589369893074036,
+              -0.3406045436859131,
+              -0.6942698955535889,
+              -0.8017510771751404
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            2,
+            33,
+            -29,
+            -48,
+            -67
+          ],
+          "cell": [
+            13,
+            12
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 151,
+            "tile": 1,
+            "box_tile": [
+              43,
+              41,
+              66,
+              57
+            ],
+            "box_frame": [
+              107,
+              41,
+              130,
+              57
+            ],
+            "lut_q8": {
+              "obj": 151,
+              "tx": 157,
+              "ty": 85,
+              "tw": 59,
+              "th": 42
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 151,
+            "box_frame": [
+              107,
+              41,
+              130,
+              57
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "e5b5ce21cec4aa84c249ecf788dabeb62bff7165855e148264b62bdd1163aeab",
+          "fp32": {
+            "cell": [
+              13,
+              12
+            ],
+            "objectness": 0.558212494500527,
+            "detected": true,
+            "box_frame_continuous": [
+              107.69234489128209,
+              41.61327169669031,
+              129.2367731166138,
+              57.02382241339128
+            ],
+            "raw_head_at_top1": [
+              0.2339106947183609,
+              0.47319525480270386,
+              -0.7098283767700195,
+              -1.2400853633880615,
+              -1.6543153524398804
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -30,
+            25,
+            -12,
+            -28,
+            -34
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 150,
+              "ty": 109,
+              "tw": 85,
+              "th": 78
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "828df833daa09c6b7aa7bbfa57446ff3f9aa1fa055f4875eb8ec2fe3c0a0ef55",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.003188885751961118,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              18.102397880483302,
+              40.0549847950388
+            ],
+            "raw_head_at_top1": [
+              -5.744889736175537,
+              0.3582325875759125,
+              -0.31862419843673706,
+              -0.7168716192245483,
+              -0.8501824140548706
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            2,
+            33,
+            -29,
+            -48,
+            -67
+          ],
+          "cell": [
+            13,
+            6
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 151,
+            "tile": 3,
+            "box_tile": [
+              43,
+              17,
+              66,
+              33
+            ],
+            "box_frame": [
+              107,
+              41,
+              130,
+              57
+            ],
+            "lut_q8": {
+              "obj": 151,
+              "tx": 157,
+              "ty": 85,
+              "tw": 59,
+              "th": 42
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 151,
+            "box_frame": [
+              107,
+              41,
+              130,
+              57
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "ba90974ae2dd3c8135b84cdf8a9aaf93e353d91cb09b9923d6f6140d29b00026",
+          "fp32": {
+            "cell": [
+              13,
+              6
+            ],
+            "objectness": 0.558212494500527,
+            "detected": true,
+            "box_frame_continuous": [
+              107.69234489128209,
+              41.61327169669032,
+              129.2367731166138,
+              57.02382241339128
+            ],
+            "raw_head_at_top1": [
+              0.2339106947183609,
+              0.47319525480270386,
+              -0.7098283767700195,
+              -1.2400853633880615,
+              -1.6543153524398804
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "08_negative_100_CAP00001",
+      "frame_sha256": "6dc9784a0da0ff55b06702f0cef5c5e4f041afd1cb51b37b72d87886fee73983",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -31,
+            16,
+            -19,
+            -27,
+            -33
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 142,
+              "ty": 99,
+              "tw": 86,
+              "th": 79
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "1ecd880f0441249efc327cbcce08dcbc6b8aa6e61cd48236ba17413cc303d62f",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.0027106830833920842,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              18.322150496670528,
+              16.37932286821435
+            ],
+            "raw_head_at_top1": [
+              -5.907840251922607,
+              0.2360648512840271,
+              -0.4585188031196594,
+              -0.6849855184555054,
+              -0.8049962520599365
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -2,
+            -10,
+            -7,
+            -41,
+            -50
+          ],
+          "cell": [
+            19,
+            9
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 104,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 104,
+              "tx": 118,
+              "ty": 117,
+              "tw": 67,
+              "th": 58
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "7a17e7991777e0a729d7bbeaeee491207d0b556679da41e1e3db06bc05eef711",
+          "fp32": {
+            "cell": [
+              19,
+              9
+            ],
+            "objectness": 0.3807581612404398,
+            "detected": false,
+            "box_frame_continuous": [
+              129.40338989225242,
+              26.962369197353645,
+              154.36049059172007,
+              48.746851588984036
+            ],
+            "raw_head_at_top1": [
+              -0.4863314628601074,
+              -0.11819717288017273,
+              -0.14564652740955353,
+              -1.0461255311965942,
+              -1.2257753610610962
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -31,
+            16,
+            -19,
+            -27,
+            -33
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 142,
+              "ty": 99,
+              "tw": 86,
+              "th": 79
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "61371200cb3e04e415b3b9ef7db0ad9773d5506d1b6709914b2f433a409a2c62",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.002675108119909659,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              18.27553396184987,
+              40.33722709563624
+            ],
+            "raw_head_at_top1": [
+              -5.92108678817749,
+              0.244314044713974,
+              -0.4585619568824768,
+              -0.690108597278595,
+              -0.8091031312942505
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -2,
+            -10,
+            -7,
+            -41,
+            -50
+          ],
+          "cell": [
+            19,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 104,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 104,
+              "tx": 118,
+              "ty": 117,
+              "tw": 67,
+              "th": 58
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "49c56a3ebbff773c27e5b0465536770aef163caa76df8771b10357a1f15daf5b",
+          "fp32": {
+            "cell": [
+              19,
+              3
+            ],
+            "objectness": 0.3807581612404398,
+            "detected": false,
+            "box_frame_continuous": [
+              129.40338989225242,
+              26.962369197353645,
+              154.36049059172007,
+              48.74685158898403
+            ],
+            "raw_head_at_top1": [
+              -0.4863314628601074,
+              -0.11819717288017273,
+              -0.14564652740955353,
+              -1.0461255311965942,
+              -1.2257753610610962
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "09_negative_100_CAP00007",
+      "frame_sha256": "6332a336f091c83192c6566ce142782ad141717d3c0c0e6dfd86ce8afc4ecb80",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -26,
+            -12,
+            -32,
+            -58,
+            -61
+          ],
+          "cell": [
+            17,
+            5
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 2,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 2,
+              "tx": 117,
+              "ty": 81,
+              "tw": 48,
+              "th": 47
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "bbd21980c850a2af5eafac55ab92ad6ef1ca9e3f45412862a920370e664b824a",
+          "fp32": {
+            "cell": [
+              17,
+              5
+            ],
+            "objectness": 0.00470668345380693,
+            "detected": false,
+            "box_frame_continuous": [
+              60.824763074646874,
+              12.55714102269384,
+              78.86863736551715,
+              29.991631805304493
+            ],
+            "raw_head_at_top1": [
+              -5.354053974151611,
+              -0.15360106527805328,
+              -0.7602287530899048,
+              -1.463339924812317,
+              -1.5054823160171509
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -27,
+            -22,
+            -35,
+            -57,
+            -58
+          ],
+          "cell": [
+            3,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 108,
+              "ty": 77,
+              "tw": 49,
+              "th": 50
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "ff3a96ff4aaab9acb49c37e3b8b520286c3e1d21364bdec01a89582fd8b2e6ad",
+          "fp32": {
+            "cell": [
+              3,
+              3
+            ],
+            "objectness": 0.004521425390212457,
+            "detected": false,
+            "box_frame_continuous": [
+              68.75853293447823,
+              3.9610483005699937,
+              86.66174629773056,
+              22.48744140508206
+            ],
+            "raw_head_at_top1": [
+              -5.3943963050842285,
+              -0.2919158339500427,
+              -0.8185986280441284,
+              -1.4729686975479126,
+              -1.4307409524917603
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -34,
+            22,
+            -19,
+            -32,
+            -37
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 0,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 0,
+              "tx": 147,
+              "ty": 99,
+              "tw": 79,
+              "th": 74
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "b78efba32bfddb1e27651999f5a686a6ef397ae4a12bc0aad309443fd6723640",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.0013886330359272087,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              17.29908154455351,
+              39.39407832437738
+            ],
+            "raw_head_at_top1": [
+              -6.578045845031738,
+              0.3036695718765259,
+              -0.5043411254882812,
+              -0.7886780500411987,
+              -0.8986246585845947
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -40,
+            35,
+            -20,
+            -41,
+            -46
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 0,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 0,
+              "tx": 159,
+              "ty": 98,
+              "tw": 67,
+              "th": 63
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "fd19430018312df04538b49c3d4bbaf454dc8f0c2903535cf97f21a82bdad424",
+          "fp32": {
+            "cell": [
+              23,
+              23
+            ],
+            "objectness": 0.0004709559233567752,
+            "detected": false,
+            "box_frame_continuous": [
+              145.25927389014822,
+              105.50338298616312,
+              159,
+              119
+            ],
+            "raw_head_at_top1": [
+              -7.660274982452393,
+              0.042531147599220276,
+              -0.50298672914505,
+              -1.0133860111236572,
+              -1.0981708765029907
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "10_negative_100_CAP00010",
+      "frame_sha256": "2cb241ced5b9473e4edb8886deb8cd4c48a676c82ea4d591bf041840bfca21c7",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -17,
+            -10,
+            -21,
+            -52,
+            -57
+          ],
+          "cell": [
+            17,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 10,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 10,
+              "tx": 118,
+              "ty": 96,
+              "tw": 54,
+              "th": 51
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "75702debfc8a0ec8c3b6cfdb6fee2e99fd90dcc1c2f257e07af0a2b0f73ed7c4",
+          "fp32": {
+            "cell": [
+              17,
+              3
+            ],
+            "objectness": 0.03027417214511566,
+            "detected": false,
+            "box_frame_continuous": [
+              59.80843619245041,
+              4.032197666586956,
+              79.91932406322177,
+              22.934902861939197
+            ],
+            "raw_head_at_top1": [
+              -3.4667184352874756,
+              -0.13633063435554504,
+              -0.5284110307693481,
+              -1.3280118703842163,
+              -1.4057631492614746
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -30,
+            43,
+            -34,
+            -42,
+            -55
+          ],
+          "cell": [
+            0,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 166,
+              "ty": 79,
+              "tw": 66,
+              "th": 53
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "f0ec46b199a17f88ff38142912a13fb16b347ac65b3c866c6ca057bf054051d5",
+          "fp32": {
+            "cell": [
+              0,
+              3
+            ],
+            "objectness": 0.0028309246772127337,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              3.314060661320143,
+              78.90659450294532,
+              23.142062446887742
+            ],
+            "raw_head_at_top1": [
+              -5.864316940307617,
+              0.6136167049407959,
+              -0.8141099214553833,
+              -1.0642911195755005,
+              -1.3458987474441528
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -19,
+            -4,
+            -24,
+            -45,
+            -52
+          ],
+          "cell": [
+            6,
+            13
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 7,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 7,
+              "tx": 124,
+              "ty": 92,
+              "tw": 62,
+              "th": 56
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "616ad24af95d2a2e97a743a56f11942ccef2421accefaaf49eab7c955818fd2b",
+          "fp32": {
+            "cell": [
+              6,
+              13
+            ],
+            "objectness": 0.019216672237544398,
+            "detected": false,
+            "box_frame_continuous": [
+              14.444190518356546,
+              67.05116710746444,
+              37.4340020724493,
+              87.86402670684024
+            ],
+            "raw_head_at_top1": [
+              -3.9325733184814453,
+              -0.060922540724277496,
+              -0.5563206076622009,
+              -1.155547857284546,
+              -1.2844091653823853
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -37,
+            35,
+            -15,
+            -37,
+            -43
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 0,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 0,
+              "tx": 159,
+              "ty": 105,
+              "tw": 72,
+              "th": 66
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "e747e2ba31aac19043b31041d9938722523cc71367db9c11cafdef6e3466cf26",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.0007914696992778906,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              24,
+              79.96945415785487,
+              37.88459857651818
+            ],
+            "raw_head_at_top1": [
+              -7.140827178955078,
+              0.4982944130897522,
+              -0.3682727813720703,
+              -0.9402058720588684,
+              -1.0711597204208374
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "11_positive_uav_only_CAP00181",
+      "frame_sha256": "0d3c1666f4d0df7c31c933a5067865f5536ec8cb47f21c41845a9556ca2167ed",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 2,
+          "score_q8": 253,
+          "box_frame": [
+            60,
+            78,
+            88,
+            102
+          ]
+        },
+        {
+          "tile": 1,
+          "score_q8": 252,
+          "box_frame": [
+            85,
+            51,
+            104,
+            66
+          ]
+        },
+        {
+          "tile": 0,
+          "score_q8": 245,
+          "box_frame": [
+            40,
+            71,
+            68,
+            92
+          ]
+        }
+      ],
+      "board_result_count": 3,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            17,
+            27,
+            -9,
+            -36,
+            -53
+          ],
+          "cell": [
+            13,
+            20
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 245,
+            "tile": 0,
+            "box_tile": [
+              40,
+              71,
+              68,
+              92
+            ],
+            "box_frame": [
+              40,
+              71,
+              68,
+              92
+            ],
+            "lut_q8": {
+              "obj": 245,
+              "tx": 152,
+              "ty": 114,
+              "tw": 74,
+              "th": 55
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 245,
+            "box_frame": [
+              40,
+              71,
+              68,
+              92
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "b12fb5975718431ffa0b43f2d1bfa60840210c33ccd9de4f42221a9b5d9ce55b",
+          "fp32": {
+            "cell": [
+              13,
+              20
+            ],
+            "objectness": 0.9578659651622318,
+            "detected": true,
+            "box_frame_continuous": [
+              40.70447188472499,
+              71.36815065168976,
+              68.07219026181673,
+              92.15151034645795
+            ],
+            "raw_head_at_top1": [
+              3.123852014541626,
+              0.3933245837688446,
+              -0.24133403599262238,
+              -0.919398844242096,
+              -1.286219835281372
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            23,
+            46,
+            13,
+            -56,
+            -71
+          ],
+          "cell": [
+            7,
+            14
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 252,
+            "tile": 1,
+            "box_tile": [
+              21,
+              51,
+              40,
+              66
+            ],
+            "box_frame": [
+              85,
+              51,
+              104,
+              66
+            ],
+            "lut_q8": {
+              "obj": 252,
+              "tx": 168,
+              "ty": 147,
+              "tw": 50,
+              "th": 39
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 252,
+            "box_frame": [
+              85,
+              51,
+              104,
+              66
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "03fc901058f576216188feaa6b4eb8306b455248e6d9a82456e45f0d596834d7",
+          "fp32": {
+            "cell": [
+              7,
+              14
+            ],
+            "objectness": 0.985446274943176,
+            "detected": true,
+            "box_frame_continuous": [
+              85.27174219738446,
+              51.02342791502062,
+              104.034670742039,
+              65.54314969354007
+            ],
+            "raw_head_at_top1": [
+              4.215247631072998,
+              0.6780422925949097,
+              0.28520649671554565,
+              -1.4149965047836304,
+              -1.7248531579971313
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            25,
+            -9,
+            5,
+            -34,
+            -46
+          ],
+          "cell": [
+            18,
+            16
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 253,
+            "tile": 2,
+            "box_tile": [
+              60,
+              54,
+              88,
+              78
+            ],
+            "box_frame": [
+              60,
+              78,
+              88,
+              102
+            ],
+            "lut_q8": {
+              "obj": 253,
+              "tx": 119,
+              "ty": 135,
+              "tw": 76,
+              "th": 63
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 253,
+            "box_frame": [
+              60,
+              78,
+              88,
+              102
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "01f34bd2d3923f5e10789cc873d6e01857ded951fbd4fe8ab5683e735de7c81c",
+          "fp32": {
+            "cell": [
+              18,
+              16
+            ],
+            "objectness": 0.9915887685345467,
+            "detected": true,
+            "box_frame_continuous": [
+              59.80651021898415,
+              78.49941251534845,
+              87.9846483018215,
+              101.79992277254827
+            ],
+            "raw_head_at_top1": [
+              4.769740581512451,
+              -0.10451577603816986,
+              0.14994797110557556,
+              -0.8783381581306458,
+              -1.1378591060638428
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            23,
+            46,
+            13,
+            -56,
+            -71
+          ],
+          "cell": [
+            7,
+            8
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 252,
+            "tile": 3,
+            "box_tile": [
+              21,
+              27,
+              40,
+              42
+            ],
+            "box_frame": [
+              85,
+              51,
+              104,
+              66
+            ],
+            "lut_q8": {
+              "obj": 252,
+              "tx": 168,
+              "ty": 147,
+              "tw": 50,
+              "th": 39
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 252,
+            "box_frame": [
+              85,
+              51,
+              104,
+              66
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "69ca1e68054b27cd3ca0e6244afacf334118fdb49e993a11af156eadad4a4162",
+          "fp32": {
+            "cell": [
+              7,
+              8
+            ],
+            "objectness": 0.985446274943176,
+            "detected": true,
+            "box_frame_continuous": [
+              85.27174219738446,
+              51.02342791502062,
+              104.034670742039,
+              65.54314969354007
+            ],
+            "raw_head_at_top1": [
+              4.215247631072998,
+              0.6780422925949097,
+              0.28520649671554565,
+              -1.4149965047836304,
+              -1.7248531579971313
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "12_positive_uav_only_CAP00011",
+      "frame_sha256": "976fce72b5a75cb6ce5833eb171f61b20514bd66c0f026b6ca5ce967649206ae",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 252,
+          "box_frame": [
+            27,
+            69,
+            57,
+            95
+          ]
+        },
+        {
+          "tile": 3,
+          "score_q8": 245,
+          "box_frame": [
+            71,
+            74,
+            101,
+            98
+          ]
+        },
+        {
+          "tile": 1,
+          "score_q8": 227,
+          "box_frame": [
+            93,
+            58,
+            113,
+            73
+          ]
+        }
+      ],
+      "board_result_count": 3,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            24,
+            -19,
+            -1,
+            -32,
+            -41
+          ],
+          "cell": [
+            10,
+            20
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 252,
+            "tile": 0,
+            "box_tile": [
+              27,
+              69,
+              57,
+              95
+            ],
+            "box_frame": [
+              27,
+              69,
+              57,
+              95
+            ],
+            "lut_q8": {
+              "obj": 252,
+              "tx": 110,
+              "ty": 126,
+              "tw": 79,
+              "th": 69
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 252,
+            "box_frame": [
+              27,
+              69,
+              57,
+              95
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "e2ed14b60ec684b127ed2df7807a9b99dc296621f5333278f15afa341d245653",
+          "fp32": {
+            "cell": [
+              10,
+              20
+            ],
+            "objectness": 0.9886928047956013,
+            "detected": true,
+            "box_frame_continuous": [
+              27.291822465096562,
+              69.10376507699203,
+              56.16107205425922,
+              94.81996694123117
+            ],
+            "raw_head_at_top1": [
+              4.470944404602051,
+              -0.2752780020236969,
+              -0.03813861310482025,
+              -0.8438652157783508,
+              -1.0054200887680054
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            11,
+            40,
+            -19,
+            -53,
+            -68
+          ],
+          "cell": [
+            9,
+            16
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 227,
+            "tile": 1,
+            "box_tile": [
+              29,
+              58,
+              49,
+              73
+            ],
+            "box_frame": [
+              93,
+              58,
+              113,
+              73
+            ],
+            "lut_q8": {
+              "obj": 227,
+              "tx": 163,
+              "ty": 99,
+              "tw": 53,
+              "th": 41
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 227,
+            "box_frame": [
+              93,
+              58,
+              113,
+              73
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "5ea5049df47992236bba290c5022779a69482570eba2d02017beb947726570d1",
+          "fp32": {
+            "cell": [
+              9,
+              16
+            ],
+            "objectness": 0.8560515441510425,
+            "detected": true,
+            "box_frame_continuous": [
+              92.83664815150259,
+              57.919297526511485,
+              112.31588775382606,
+              73.14253517065922
+            ],
+            "raw_head_at_top1": [
+              1.7828752994537354,
+              0.5930601954460144,
+              -0.4779806137084961,
+              -1.3682128190994263,
+              -1.6688662767410278
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            24,
+            -19,
+            -1,
+            -32,
+            -41
+          ],
+          "cell": [
+            10,
+            14
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 252,
+            "tile": 2,
+            "box_tile": [
+              27,
+              45,
+              57,
+              71
+            ],
+            "box_frame": [
+              27,
+              69,
+              57,
+              95
+            ],
+            "lut_q8": {
+              "obj": 252,
+              "tx": 110,
+              "ty": 126,
+              "tw": 79,
+              "th": 69
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 252,
+            "box_frame": [
+              27,
+              69,
+              57,
+              95
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "2102eba226a91668f5a6688905f77570eb5615d2e9b21758c3533cd26d12d85d",
+          "fp32": {
+            "cell": [
+              10,
+              14
+            ],
+            "objectness": 0.9886928047956013,
+            "detected": true,
+            "box_frame_continuous": [
+              27.291822465096562,
+              69.10376507699203,
+              56.16107205425922,
+              94.81996694123117
+            ],
+            "raw_head_at_top1": [
+              4.470944404602051,
+              -0.2752780020236969,
+              -0.03813861310482025,
+              -0.8438652157783508,
+              -1.0054200887680054
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            17,
+            -4,
+            5,
+            -32,
+            -47
+          ],
+          "cell": [
+            5,
+            15
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 245,
+            "tile": 3,
+            "box_tile": [
+              7,
+              50,
+              37,
+              74
+            ],
+            "box_frame": [
+              71,
+              74,
+              101,
+              98
+            ],
+            "lut_q8": {
+              "obj": 245,
+              "tx": 124,
+              "ty": 135,
+              "tw": 79,
+              "th": 62
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 245,
+            "box_frame": [
+              71,
+              74,
+              101,
+              98
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "61cd7f6e75d8329b58e2a07be727258eb0cd9b317d7dd0ef441e9a9b3d3b1b40",
+          "fp32": {
+            "cell": [
+              5,
+              15
+            ],
+            "objectness": 0.9587678426373624,
+            "detected": true,
+            "box_frame_continuous": [
+              71.3468002685853,
+              74.6085813682821,
+              100.56296677000894,
+              97.64408448236364
+            ],
+            "raw_head_at_top1": [
+              3.146430492401123,
+              -0.04512413591146469,
+              0.12650135159492493,
+              -0.8267388343811035,
+              -1.152936339378357
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "13_positive_uav_only_CAP00178",
+      "frame_sha256": "3b45b81d9a3ca5fdddc5b0cc210e2a6bb42b5c9c3f3512397b63b0a72b4e7b9e",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 2,
+          "score_q8": 249,
+          "box_frame": [
+            52,
+            88,
+            80,
+            108
+          ]
+        },
+        {
+          "tile": 3,
+          "score_q8": 249,
+          "box_frame": [
+            73,
+            97,
+            100,
+            115
+          ]
+        },
+        {
+          "tile": 1,
+          "score_q8": 241,
+          "box_frame": [
+            81,
+            58,
+            98,
+            75
+          ]
+        }
+      ],
+      "board_result_count": 3,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            10,
+            51,
+            21,
+            -54,
+            -76
+          ],
+          "cell": [
+            21,
+            16
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 222,
+            "tile": 0,
+            "box_tile": [
+              77,
+              60,
+              95,
+              73
+            ],
+            "box_frame": [
+              77,
+              60,
+              95,
+              73
+            ],
+            "lut_q8": {
+              "obj": 222,
+              "tx": 172,
+              "ty": 159,
+              "tw": 52,
+              "th": 35
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 222,
+            "box_frame": [
+              77,
+              60,
+              95,
+              73
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "fd42f84c693de408e7ca6930c3d73514e114c89ec62ececf72d7670cdaa3f7ce",
+          "fp32": {
+            "cell": [
+              21,
+              16
+            ],
+            "objectness": 0.8612510187514091,
+            "detected": true,
+            "box_frame_continuous": [
+              77.21138190555824,
+              59.98818936030977,
+              95,
+              72.97336819508256
+            ],
+            "raw_head_at_top1": [
+              1.8257195949554443,
+              0.7513900399208069,
+              0.49037468433380127,
+              -1.398507833480835,
+              -1.855210542678833
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            15,
+            -14,
+            31,
+            -61,
+            -62
+          ],
+          "cell": [
+            6,
+            16
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 241,
+            "tile": 1,
+            "box_tile": [
+              17,
+              58,
+              34,
+              75
+            ],
+            "box_frame": [
+              81,
+              58,
+              98,
+              75
+            ],
+            "lut_q8": {
+              "obj": 241,
+              "tx": 115,
+              "ty": 172,
+              "tw": 45,
+              "th": 46
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 241,
+            "box_frame": [
+              81,
+              58,
+              98,
+              75
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "928b103cb836ebd37a51ced7039cb35439de7f24eb237ada7869c7f683879ca2",
+          "fp32": {
+            "cell": [
+              6,
+              16
+            ],
+            "objectness": 0.9358283820554107,
+            "detected": true,
+            "box_frame_continuous": [
+              81.60482189249245,
+              58.18759359701308,
+              97.99994773713738,
+              75.28015399237977
+            ],
+            "raw_head_at_top1": [
+              2.679871082305908,
+              -0.1982620805501938,
+              0.7697575688362122,
+              -1.5800912380218506,
+              -1.5296322107315063
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            20,
+            15,
+            4,
+            -36,
+            -54
+          ],
+          "cell": [
+            16,
+            18
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 249,
+            "tile": 2,
+            "box_tile": [
+              52,
+              64,
+              80,
+              84
+            ],
+            "box_frame": [
+              52,
+              88,
+              80,
+              108
+            ],
+            "lut_q8": {
+              "obj": 249,
+              "tx": 141,
+              "ty": 134,
+              "tw": 74,
+              "th": 54
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 249,
+            "box_frame": [
+              52,
+              88,
+              80,
+              108
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "7e2d2850900efd5635278da647f8d1932be65755c5cb7dc01f7d408f2fb881cc",
+          "fp32": {
+            "cell": [
+              16,
+              18
+            ],
+            "objectness": 0.9759238141728096,
+            "detected": true,
+            "box_frame_continuous": [
+              52.61095304034117,
+              87.99941363241962,
+              79.79751486365333,
+              108.19577247094512
+            ],
+            "raw_head_at_top1": [
+              3.7021613121032715,
+              0.2049483358860016,
+              0.09767062216997147,
+              -0.9286762475967407,
+              -1.3226439952850342
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            20,
+            21,
+            15,
+            -38,
+            -60
+          ],
+          "cell": [
+            5,
+            20
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 249,
+            "tile": 3,
+            "box_tile": [
+              9,
+              73,
+              36,
+              91
+            ],
+            "box_frame": [
+              73,
+              97,
+              100,
+              115
+            ],
+            "lut_q8": {
+              "obj": 249,
+              "tx": 147,
+              "ty": 150,
+              "tw": 71,
+              "th": 48
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 249,
+            "box_frame": [
+              73,
+              97,
+              100,
+              115
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "fb7d31938576a38f9f7f8ca8d3a9b0dff540ca17bf7bbd0711b48c5197952ac3",
+          "fp32": {
+            "cell": [
+              5,
+              20
+            ],
+            "objectness": 0.9718636417816324,
+            "detected": true,
+            "box_frame_continuous": [
+              73.36373523597173,
+              97.33678552793135,
+              99.25758588926294,
+              115.33708342369918
+            ],
+            "raw_head_at_top1": [
+              3.5421528816223145,
+              0.3131958544254303,
+              0.34017741680145264,
+              -0.9960049986839294,
+              -1.4663166999816895
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "14_positive_uav_only_CAP00007",
+      "frame_sha256": "77811490bb43c327066ae6f1eab2cc24517fcfa8d7f168da0d953b9cb9caaf0f",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 254,
+          "box_frame": [
+            59,
+            41,
+            81,
+            59
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            27,
+            2,
+            0,
+            -48,
+            -59
+          ],
+          "cell": [
+            17,
+            12
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 0,
+            "box_tile": [
+              59,
+              41,
+              81,
+              59
+            ],
+            "box_frame": [
+              59,
+              41,
+              81,
+              59
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 129,
+              "ty": 128,
+              "tw": 59,
+              "th": 49
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 254,
+            "box_frame": [
+              59,
+              41,
+              81,
+              59
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "f119e20ddf9adacb0cb834aeef3fe65979c335e50c45ce9f122ed93d9f84cd87",
+          "fp32": {
+            "cell": [
+              17,
+              12
+            ],
+            "objectness": 0.9922086409722967,
+            "detected": true,
+            "box_frame_continuous": [
+              59.26880777809093,
+              40.826515264260806,
+              80.83390120339907,
+              59.21275020976029
+            ],
+            "raw_head_at_top1": [
+              4.846918106079102,
+              0.05136578157544136,
+              0.019633367657661438,
+              -1.2388490438461304,
+              -1.4401425123214722
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            19,
+            24,
+            -1,
+            -58,
+            -65
+          ],
+          "cell": [
+            1,
+            12
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 248,
+            "tile": 1,
+            "box_tile": [
+              0,
+              42,
+              15,
+              58
+            ],
+            "box_frame": [
+              64,
+              42,
+              79,
+              58
+            ],
+            "lut_q8": {
+              "obj": 248,
+              "tx": 149,
+              "ty": 126,
+              "tw": 48,
+              "th": 44
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 248,
+            "box_frame": [
+              64,
+              42,
+              79,
+              58
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "3bb681aa45e0fbfc21efcdc35f02d91a39e15aeff8996f4e272369dad63359cc",
+          "fp32": {
+            "cell": [
+              1,
+              12
+            ],
+            "objectness": 0.9612598886597749,
+            "detected": true,
+            "box_frame_continuous": [
+              64,
+              41.88242269026873,
+              79.21541897653319,
+              57.9825645219292
+            ],
+            "raw_head_at_top1": [
+              3.211369276046753,
+              0.34777653217315674,
+              -0.06753204762935638,
+              -1.4840617179870605,
+              -1.6019459962844849
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            27,
+            2,
+            0,
+            -48,
+            -59
+          ],
+          "cell": [
+            17,
+            6
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 2,
+            "box_tile": [
+              59,
+              17,
+              81,
+              35
+            ],
+            "box_frame": [
+              59,
+              41,
+              81,
+              59
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 129,
+              "ty": 128,
+              "tw": 59,
+              "th": 49
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 254,
+            "box_frame": [
+              59,
+              41,
+              81,
+              59
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "97de7260fda68a0f6cc04fa53a69966e6c86a330be9dda83ac1f27b44ef271c1",
+          "fp32": {
+            "cell": [
+              17,
+              6
+            ],
+            "objectness": 0.9922086409722967,
+            "detected": true,
+            "box_frame_continuous": [
+              59.26880777809093,
+              40.826515264260806,
+              80.83390120339907,
+              59.21275020976029
+            ],
+            "raw_head_at_top1": [
+              4.846918106079102,
+              0.05136578157544136,
+              0.019633367657661438,
+              -1.2388490438461304,
+              -1.4401425123214722
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            19,
+            24,
+            -1,
+            -58,
+            -65
+          ],
+          "cell": [
+            1,
+            6
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 248,
+            "tile": 3,
+            "box_tile": [
+              0,
+              18,
+              15,
+              34
+            ],
+            "box_frame": [
+              64,
+              42,
+              79,
+              58
+            ],
+            "lut_q8": {
+              "obj": 248,
+              "tx": 149,
+              "ty": 126,
+              "tw": 48,
+              "th": 44
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 248,
+            "box_frame": [
+              64,
+              42,
+              79,
+              58
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "22cfcf26445e74165d4a0bc4fbee07056d400f29d4edcd8ffeed383f893733df",
+          "fp32": {
+            "cell": [
+              1,
+              6
+            ],
+            "objectness": 0.9612598886597749,
+            "detected": true,
+            "box_frame_continuous": [
+              64,
+              41.882422690268726,
+              79.21541897653319,
+              57.9825645219292
+            ],
+            "raw_head_at_top1": [
+              3.211369276046753,
+              0.34777653217315674,
+              -0.06753204762935638,
+              -1.4840617179870605,
+              -1.6019459962844849
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "15_positive_uav_only_CAP00019",
+      "frame_sha256": "2b9eef6890a391ecc0667a659d70dc8f2b3c4f3a7cf3909f0003f69e0dcd7d56",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 254,
+          "box_frame": [
+            16,
+            52,
+            45,
+            72
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            27,
+            28,
+            -1,
+            -33,
+            -57
+          ],
+          "cell": [
+            7,
+            15
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 0,
+            "box_tile": [
+              16,
+              52,
+              45,
+              72
+            ],
+            "box_frame": [
+              16,
+              52,
+              45,
+              72
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 153,
+              "ty": 126,
+              "tw": 78,
+              "th": 51
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 254,
+            "box_frame": [
+              16,
+              52,
+              45,
+              72
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "1e576e8565b0d91d37b230ae3c01094646f1a38eb8160a9114bc940513b52ac6",
+          "fp32": {
+            "cell": [
+              7,
+              15
+            ],
+            "objectness": 0.9942506667559612,
+            "detected": true,
+            "box_frame_continuous": [
+              16.142137699745902,
+              52.401343263492464,
+              44.66150435423188,
+              71.55687992959591
+            ],
+            "raw_head_at_top1": [
+              5.152905464172363,
+              0.4073623716831207,
+              -0.02088916301727295,
+              -0.8612572550773621,
+              -1.3891916275024414
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -8,
+            27,
+            -1,
+            -50,
+            -67
+          ],
+          "cell": [
+            6,
+            5
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 46,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 46,
+              "tx": 152,
+              "ty": 126,
+              "tw": 57,
+              "th": 42
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "ef3eefddca0c306a98cf111948481d59173cc6501b1ae8dda6898e786f07c21b",
+          "fp32": {
+            "cell": [
+              6,
+              5
+            ],
+            "objectness": 0.1680001395392758,
+            "detected": false,
+            "box_frame_continuous": [
+              79.7746206098196,
+              14.174602049268767,
+              101.0202966767677,
+              29.769420178041432
+            ],
+            "raw_head_at_top1": [
+              -1.5998674631118774,
+              0.40281856060028076,
+              -0.027990713715553284,
+              -1.2580536603927612,
+              -1.6401399374008179
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            27,
+            28,
+            -1,
+            -33,
+            -57
+          ],
+          "cell": [
+            7,
+            9
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 2,
+            "box_tile": [
+              16,
+              28,
+              45,
+              48
+            ],
+            "box_frame": [
+              16,
+              52,
+              45,
+              72
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 153,
+              "ty": 126,
+              "tw": 78,
+              "th": 51
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 254,
+            "box_frame": [
+              16,
+              52,
+              45,
+              72
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "3da119aa7683cfb2041f8b490a4b74f49a97caf7de84a0b3e85f91fd03b9d34b",
+          "fp32": {
+            "cell": [
+              7,
+              9
+            ],
+            "objectness": 0.9942506667559612,
+            "detected": true,
+            "box_frame_continuous": [
+              16.142137699745902,
+              52.401343263492464,
+              44.66150435423188,
+              71.55687992959591
+            ],
+            "raw_head_at_top1": [
+              5.152905464172363,
+              0.4073623716831207,
+              -0.02088916301727295,
+              -0.8612572550773621,
+              -1.3891916275024414
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -16,
+            2,
+            -14,
+            -47,
+            -53
+          ],
+          "cell": [
+            9,
+            7
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 12,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 12,
+              "tx": 129,
+              "ty": 106,
+              "tw": 60,
+              "th": 55
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "9ed71f02dad136c9ce3daf29a313ea2333426d35170556bccfddae1bd5679546",
+          "fp32": {
+            "cell": [
+              9,
+              8
+            ],
+            "objectness": 0.03958055769197384,
+            "detected": false,
+            "box_frame_continuous": [
+              90.43619743146598,
+              46.899449949768105,
+              113.60474719732849,
+              68.19942819427848
+            ],
+            "raw_head_at_top1": [
+              -3.1890320777893066,
+              0.02047302946448326,
+              -0.4584239721298218,
+              -1.1453521251678467,
+              -1.2547743320465088
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "16_positive_uav_only_CAP00023",
+      "frame_sha256": "57713d299d7272f00ab7e6c193f4decd6047634f5313b9e2ebfa93004882e73d",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 254,
+          "box_frame": [
+            68,
+            69,
+            87,
+            87
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            27,
+            -11,
+            17,
+            -55,
+            -60
+          ],
+          "cell": [
+            19,
+            19
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 0,
+            "box_tile": [
+              68,
+              69,
+              87,
+              87
+            ],
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 117,
+              "ty": 153,
+              "tw": 51,
+              "th": 48
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 254,
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "5dadf767d3f37b46b48111811a598b164a56d9f642df8cfbd8143b1557ef9c44",
+          "fp32": {
+            "cell": [
+              19,
+              19
+            ],
+            "objectness": 0.9937554215897445,
+            "detected": true,
+            "box_frame_continuous": [
+              68.59046364320257,
+              69.48929735077878,
+              87.09811405355272,
+              87.34116872028123
+            ],
+            "raw_head_at_top1": [
+              5.069777488708496,
+              -0.1560269147157669,
+              0.4213584065437317,
+              -1.4319950342178345,
+              -1.476497769355774
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            27,
+            -11,
+            17,
+            -55,
+            -60
+          ],
+          "cell": [
+            3,
+            19
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 1,
+            "box_tile": [
+              4,
+              69,
+              23,
+              87
+            ],
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 117,
+              "ty": 153,
+              "tw": 51,
+              "th": 48
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 254,
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "b3a3cdf2d6cec81e07b0e5ca8bb0331eeccc08abb0bafcf6957147499e41c8b5",
+          "fp32": {
+            "cell": [
+              3,
+              19
+            ],
+            "objectness": 0.9937554215897445,
+            "detected": true,
+            "box_frame_continuous": [
+              68.59046364320257,
+              69.48929735077878,
+              87.09811405355273,
+              87.34116872028123
+            ],
+            "raw_head_at_top1": [
+              5.069777488708496,
+              -0.1560269147157669,
+              0.4213584065437317,
+              -1.4319950342178345,
+              -1.476497769355774
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            27,
+            -11,
+            17,
+            -55,
+            -60
+          ],
+          "cell": [
+            19,
+            13
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 2,
+            "box_tile": [
+              68,
+              45,
+              87,
+              63
+            ],
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 117,
+              "ty": 153,
+              "tw": 51,
+              "th": 48
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 254,
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "8993977d659438656f28c5e66b312c014d2d0ac5f5684a9c20fa5b37bb0bfca8",
+          "fp32": {
+            "cell": [
+              19,
+              13
+            ],
+            "objectness": 0.9937554215897445,
+            "detected": true,
+            "box_frame_continuous": [
+              68.59046364320257,
+              69.48929735077878,
+              87.09811405355272,
+              87.34116872028123
+            ],
+            "raw_head_at_top1": [
+              5.069777488708496,
+              -0.1560269147157669,
+              0.4213584065437317,
+              -1.4319950342178345,
+              -1.476497769355774
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            27,
+            -11,
+            17,
+            -55,
+            -60
+          ],
+          "cell": [
+            3,
+            13
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 3,
+            "box_tile": [
+              4,
+              45,
+              23,
+              63
+            ],
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 117,
+              "ty": 153,
+              "tw": 51,
+              "th": 48
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 254,
+            "box_frame": [
+              68,
+              69,
+              87,
+              87
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "daddea185179e8a916943ba736319afd770043782e3aa604ed564dc9702b2ab5",
+          "fp32": {
+            "cell": [
+              3,
+              13
+            ],
+            "objectness": 0.9937554215897445,
+            "detected": true,
+            "box_frame_continuous": [
+              68.59046364320257,
+              69.48929735077878,
+              87.09811405355273,
+              87.34116872028123
+            ],
+            "raw_head_at_top1": [
+              5.069777488708496,
+              -0.1560269147157669,
+              0.4213584065437317,
+              -1.4319950342178345,
+              -1.476497769355774
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "17_positive_uav_only_CAP00192",
+      "frame_sha256": "f6368155d9a720d23c7c5f1a67627a41b0045ab6f36c19401162733d84c8439f",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 0,
+          "score_q8": 254,
+          "box_frame": [
+            73,
+            68,
+            95,
+            89
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            27,
+            -22,
+            15,
+            -42,
+            -51
+          ],
+          "cell": [
+            21,
+            19
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 0,
+            "box_tile": [
+              73,
+              68,
+              95,
+              89
+            ],
+            "box_frame": [
+              73,
+              68,
+              95,
+              89
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 108,
+              "ty": 150,
+              "tw": 66,
+              "th": 57
+            }
+          },
+          "board_candidate": {
+            "tile": 0,
+            "score_q8": 254,
+            "box_frame": [
+              73,
+              68,
+              95,
+              89
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "481d18f2c5a0cbac042caec0850a88c86ac1b7b4bfa3c7bebf7bdeb4eee3a2c2",
+          "fp32": {
+            "cell": [
+              21,
+              19
+            ],
+            "objectness": 0.9932092738469183,
+            "detected": true,
+            "box_frame_continuous": [
+              73.52900953635728,
+              67.62044428360528,
+              95,
+              89.0991946456918
+            ],
+            "raw_head_at_top1": [
+              4.9853835105896,
+              -0.31251683831214905,
+              0.3637787997722626,
+              -1.080803394317627,
+              -1.2440202236175537
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            26,
+            -27,
+            15,
+            -46,
+            -51
+          ],
+          "cell": [
+            5,
+            19
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 253,
+            "tile": 1,
+            "box_tile": [
+              10,
+              68,
+              33,
+              89
+            ],
+            "box_frame": [
+              74,
+              68,
+              97,
+              89
+            ],
+            "lut_q8": {
+              "obj": 253,
+              "tx": 103,
+              "ty": 150,
+              "tw": 61,
+              "th": 57
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 253,
+            "box_frame": [
+              74,
+              68,
+              97,
+              89
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "7fdf7c12f6146a27f10a2d6de9369fcf8cf0d98e510e76b9fbe6c78c76f26b10",
+          "fp32": {
+            "cell": [
+              5,
+              19
+            ],
+            "objectness": 0.9916115700912428,
+            "detected": true,
+            "box_frame_continuous": [
+              74.38139786310872,
+              67.58189704691591,
+              96.86821727583387,
+              89.13156446421908
+            ],
+            "raw_head_at_top1": [
+              4.772478103637695,
+              -0.3796890676021576,
+              0.3605876863002777,
+              -1.1845353841781616,
+              -1.239771842956543
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            27,
+            -22,
+            15,
+            -42,
+            -51
+          ],
+          "cell": [
+            21,
+            13
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 254,
+            "tile": 2,
+            "box_tile": [
+              73,
+              44,
+              95,
+              65
+            ],
+            "box_frame": [
+              73,
+              68,
+              95,
+              89
+            ],
+            "lut_q8": {
+              "obj": 254,
+              "tx": 108,
+              "ty": 150,
+              "tw": 66,
+              "th": 57
+            }
+          },
+          "board_candidate": {
+            "tile": 2,
+            "score_q8": 254,
+            "box_frame": [
+              73,
+              68,
+              95,
+              89
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "6c3f5be4d56a103a4418e19200c16e458a456ccec87993cc4f8dac956e573c52",
+          "fp32": {
+            "cell": [
+              21,
+              13
+            ],
+            "objectness": 0.9932092738469183,
+            "detected": true,
+            "box_frame_continuous": [
+              73.52900953635728,
+              67.62044428360528,
+              95,
+              89.0991946456918
+            ],
+            "raw_head_at_top1": [
+              4.9853835105896,
+              -0.31251683831214905,
+              0.3637787997722626,
+              -1.080803394317627,
+              -1.2440202236175537
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            26,
+            -27,
+            15,
+            -46,
+            -51
+          ],
+          "cell": [
+            5,
+            13
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 253,
+            "tile": 3,
+            "box_tile": [
+              10,
+              44,
+              33,
+              65
+            ],
+            "box_frame": [
+              74,
+              68,
+              97,
+              89
+            ],
+            "lut_q8": {
+              "obj": 253,
+              "tx": 103,
+              "ty": 150,
+              "tw": 61,
+              "th": 57
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 253,
+            "box_frame": [
+              74,
+              68,
+              97,
+              89
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "7ff3dca44a782975833d7433d453cf06384e24c4c07591951a29f0e1ee00b044",
+          "fp32": {
+            "cell": [
+              5,
+              13
+            ],
+            "objectness": 0.9916115700912428,
+            "detected": true,
+            "box_frame_continuous": [
+              74.38139786310872,
+              67.58189704691591,
+              96.86821727583387,
+              89.13156446421908
+            ],
+            "raw_head_at_top1": [
+              4.772478103637695,
+              -0.3796890676021576,
+              0.3605876863002777,
+              -1.1845353841781616,
+              -1.239771842956543
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "18_positive_uav_only_CAP00132",
+      "frame_sha256": "9b6e45cbe9dcdb75518bf74c02c3914742850defc260e3cd94d86c6fb6073fa6",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 1,
+          "score_q8": 128,
+          "box_frame": [
+            102,
+            58,
+            118,
+            75
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -17,
+            2,
+            -19,
+            -58,
+            -66
+          ],
+          "cell": [
+            19,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 10,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 10,
+              "tx": 129,
+              "ty": 99,
+              "tw": 48,
+              "th": 43
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "7137989c297cf42edaa4e20d63913e5c0c532a59c7b2305c4d9799098e106697",
+          "fp32": {
+            "cell": [
+              20,
+              3
+            ],
+            "objectness": 0.034755519080077305,
+            "detected": false,
+            "box_frame_continuous": [
+              71.89769789293248,
+              4.054116551895943,
+              91.72982605896343,
+              22.670076329144216
+            ],
+            "raw_head_at_top1": [
+              -3.324043035507202,
+              -0.18677914142608643,
+              -0.6609594821929932,
+              -1.3456364870071411,
+              -1.4247612953186035
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            0,
+            -15,
+            22,
+            -63,
+            -62
+          ],
+          "cell": [
+            11,
+            16
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 128,
+            "tile": 1,
+            "box_tile": [
+              38,
+              58,
+              54,
+              75
+            ],
+            "box_frame": [
+              102,
+              58,
+              118,
+              75
+            ],
+            "lut_q8": {
+              "obj": 128,
+              "tx": 114,
+              "ty": 160,
+              "tw": 44,
+              "th": 46
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 128,
+            "box_frame": [
+              102,
+              58,
+              118,
+              75
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "6b9363fd39f8847dc4536a58152ddd7e3ed8bc81147c83a8e0a4d6d2b6fc12f4",
+          "fp32": {
+            "cell": [
+              11,
+              16
+            ],
+            "objectness": 0.4427584311183511,
+            "detected": false,
+            "box_frame_continuous": [
+              101.7374980417056,
+              57.92787382158533,
+              117.86059803165523,
+              75.03066296566533
+            ],
+            "raw_head_at_top1": [
+              -0.22997452318668365,
+              -0.2016323208808899,
+              0.4887719750404358,
+              -1.6002336740493774,
+              -1.5289043188095093
+            ],
+            "same_detection_as_int8": false
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -17,
+            -10,
+            -21,
+            -56,
+            -52
+          ],
+          "cell": [
+            9,
+            18
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 10,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 10,
+              "tx": 118,
+              "ty": 96,
+              "tw": 50,
+              "th": 56
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "92ddc528dba01e9ded33aead10579b8d3839e65c0f4f6116ba8d32314b09fb9d",
+          "fp32": {
+            "cell": [
+              9,
+              18
+            ],
+            "objectness": 0.028721793444633832,
+            "detected": false,
+            "box_frame_continuous": [
+              28.6243256046607,
+              87.10614358885998,
+              47.0632401468567,
+              107.90934717834575
+            ],
+            "raw_head_at_top1": [
+              -3.5209567546844482,
+              -0.15653598308563232,
+              -0.5025723576545715,
+              -1.4366024732589722,
+              -1.2850016355514526
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            0,
+            -15,
+            22,
+            -63,
+            -62
+          ],
+          "cell": [
+            11,
+            10
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 128,
+            "tile": 3,
+            "box_tile": [
+              38,
+              34,
+              54,
+              51
+            ],
+            "box_frame": [
+              102,
+              58,
+              118,
+              75
+            ],
+            "lut_q8": {
+              "obj": 128,
+              "tx": 114,
+              "ty": 160,
+              "tw": 44,
+              "th": 46
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 128,
+            "box_frame": [
+              102,
+              58,
+              118,
+              75
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "b1fc32203dbc8aa0fd2199af1168ea6cac20e3bb805de4ddc3b66a053cfdf743",
+          "fp32": {
+            "cell": [
+              11,
+              10
+            ],
+            "objectness": 0.4427584311183511,
+            "detected": false,
+            "box_frame_continuous": [
+              101.7374980417056,
+              57.92787382158534,
+              117.86059803165523,
+              75.03066296566534
+            ],
+            "raw_head_at_top1": [
+              -0.22997452318668365,
+              -0.2016323208808899,
+              0.4887719750404358,
+              -1.6002336740493774,
+              -1.5289043188095093
+            ],
+            "same_detection_as_int8": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "19_positive_uav_only_CAP00145",
+      "frame_sha256": "a06560949acf9d2801bacef05972878994be51c8bc28e654729ca2eb14ef1444",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 1,
+          "score_q8": 128,
+          "box_frame": [
+            90,
+            76,
+            107,
+            89
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -18,
+            -33,
+            -82,
+            -23,
+            -32
+          ],
+          "cell": [
+            21,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 8,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 8,
+              "tx": 98,
+              "ty": 32,
+              "tw": 92,
+              "th": 80
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "157f1b976a7e68ac614edc92fc7ac1ea212a88b9e76c10116b90d07f5546d60c",
+          "fp32": {
+            "cell": [
+              21,
+              3
+            ],
+            "objectness": 0.031180468921009764,
+            "detected": false,
+            "box_frame_continuous": [
+              68.25834384091547,
+              0,
+              95,
+              27.447026975022446
+            ],
+            "raw_head_at_top1": [
+              -3.436286449432373,
+              -0.4866132438182831,
+              -1.9456809759140015,
+              -0.576772928237915,
+              -0.7936088442802429
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            0,
+            38,
+            19,
+            -61,
+            -75
+          ],
+          "cell": [
+            8,
+            20
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 128,
+            "tile": 1,
+            "box_tile": [
+              26,
+              76,
+              43,
+              89
+            ],
+            "box_frame": [
+              90,
+              76,
+              107,
+              89
+            ],
+            "lut_q8": {
+              "obj": 128,
+              "tx": 161,
+              "ty": 156,
+              "tw": 45,
+              "th": 36
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 128,
+            "box_frame": [
+              90,
+              76,
+              107,
+              89
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "13cea7dbe62713e93d2f8ce49142247d077bfe75b825c6d800158522e8a3505c",
+          "fp32": {
+            "cell": [
+              8,
+              20
+            ],
+            "objectness": 0.4308645548548376,
+            "detected": false,
+            "box_frame_continuous": [
+              90.18435055670471,
+              75.91759950978721,
+              106.87113676026043,
+              88.94843773637965
+            ],
+            "raw_head_at_top1": [
+              -0.2783246636390686,
+              0.5405309200286865,
+              0.4399816393852234,
+              -1.5587875843048096,
+              -1.8511502742767334
+            ],
+            "same_detection_as_int8": false
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -24,
+            15,
+            -12,
+            -22,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 141,
+              "ty": 109,
+              "tw": 93,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "809dddbe63e7d94f046887d028693310167a89f63a6bd00e563d33f1330e9542",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.009364092024412027,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              19.75842567141331,
+              41.942581977382396
+            ],
+            "raw_head_at_top1": [
+              -4.661464691162109,
+              0.202006995677948,
+              -0.27648937702178955,
+              -0.5503941178321838,
+              -0.6728413701057434
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            0,
+            38,
+            19,
+            -61,
+            -75
+          ],
+          "cell": [
+            8,
+            14
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 128,
+            "tile": 3,
+            "box_tile": [
+              26,
+              52,
+              43,
+              65
+            ],
+            "box_frame": [
+              90,
+              76,
+              107,
+              89
+            ],
+            "lut_q8": {
+              "obj": 128,
+              "tx": 161,
+              "ty": 156,
+              "tw": 45,
+              "th": 36
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 128,
+            "box_frame": [
+              90,
+              76,
+              107,
+              89
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "1701e6aacf441579fed459d1f44a26eb42dc718bec1d01437698358597e4fc92",
+          "fp32": {
+            "cell": [
+              8,
+              14
+            ],
+            "objectness": 0.4308645548548376,
+            "detected": false,
+            "box_frame_continuous": [
+              90.18435055670471,
+              75.91759950978721,
+              106.87113676026043,
+              88.94843773637965
+            ],
+            "raw_head_at_top1": [
+              -0.2783246636390686,
+              0.5405309200286865,
+              0.4399816393852234,
+              -1.5587875843048096,
+              -1.8511502742767334
+            ],
+            "same_detection_as_int8": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "20_positive_uav_only_CAP00187",
+      "frame_sha256": "4b368908511d69683ebfeccc4482fa1df8074a15a6f20bb68969f0fe44ea6406",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [
+        {
+          "tile": 1,
+          "score_q8": 128,
+          "box_frame": [
+            90,
+            59,
+            107,
+            75
+          ]
+        }
+      ],
+      "board_result_count": 1,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -23,
+            15,
+            -8,
+            -22,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 141,
+              "ty": 115,
+              "tw": 93,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "9ad17c5ca10a1db583d30d3b6ff469d915b37918025e9932716f61104d3921ad",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.0122571582702232,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              19.920025535411373,
+              18.17315347789177
+            ],
+            "raw_head_at_top1": [
+              -4.389312267303467,
+              0.21027708053588867,
+              -0.21438248455524445,
+              -0.5366416573524475,
+              -0.6571061611175537
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            0,
+            19,
+            27,
+            -60,
+            -67
+          ],
+          "cell": [
+            8,
+            16
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 128,
+            "tile": 1,
+            "box_tile": [
+              26,
+              59,
+              43,
+              75
+            ],
+            "box_frame": [
+              90,
+              59,
+              107,
+              75
+            ],
+            "lut_q8": {
+              "obj": 128,
+              "tx": 145,
+              "ty": 167,
+              "tw": 46,
+              "th": 42
+            }
+          },
+          "board_candidate": {
+            "tile": 1,
+            "score_q8": 128,
+            "box_frame": [
+              90,
+              59,
+              107,
+              75
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "8a51a384244d200d5dedf5563b30096b6fe0b4e6d642ee4985a1379f1d86e484",
+          "fp32": {
+            "cell": [
+              8,
+              16
+            ],
+            "objectness": 0.45184415265408073,
+            "detected": false,
+            "box_frame_continuous": [
+              89.68535093775054,
+              58.80508621499409,
+              106.82920710157472,
+              74.43706165120172
+            ],
+            "raw_head_at_top1": [
+              -0.193222314119339,
+              0.25871244072914124,
+              0.6422791481018066,
+              -1.5259853601455688,
+              -1.6372978687286377
+            ],
+            "same_detection_as_int8": false
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -23,
+            25,
+            -19,
+            -28,
+            -36
+          ],
+          "cell": [
+            0,
+            16
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 150,
+              "ty": 99,
+              "tw": 85,
+              "th": 75
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "ba9ab18030db6358f7083f5cffeb17a6be47bea83f0564fa2c378f7ae815a884",
+          "fp32": {
+            "cell": [
+              0,
+              17
+            ],
+            "objectness": 0.01151629387895135,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              79.37998852518251,
+              17.46881683152041,
+              107.62700230565179
+            ],
+            "raw_head_at_top1": [
+              -4.452409267425537,
+              0.2989045977592468,
+              -0.507098913192749,
+              -0.7718188166618347,
+              -0.8748807907104492
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            0,
+            19,
+            27,
+            -60,
+            -67
+          ],
+          "cell": [
+            8,
+            10
+          ],
+          "int8_candidate": {
+            "detected": true,
+            "score_q8": 128,
+            "tile": 3,
+            "box_tile": [
+              26,
+              35,
+              43,
+              51
+            ],
+            "box_frame": [
+              90,
+              59,
+              107,
+              75
+            ],
+            "lut_q8": {
+              "obj": 128,
+              "tx": 145,
+              "ty": 167,
+              "tw": 46,
+              "th": 42
+            }
+          },
+          "board_candidate": {
+            "tile": 3,
+            "score_q8": 128,
+            "box_frame": [
+              90,
+              59,
+              107,
+              75
+            ]
+          },
+          "exact_match": true,
+          "int8_head_sha256": "2725bb3714a5590ee7e73426faa545edecf3bf5f9df5dbf4d021bf2ac6a775ae",
+          "fp32": {
+            "cell": [
+              8,
+              10
+            ],
+            "objectness": 0.45184415265408073,
+            "detected": false,
+            "box_frame_continuous": [
+              89.68535093775054,
+              58.80508621499408,
+              106.82920710157472,
+              74.43706165120172
+            ],
+            "raw_head_at_top1": [
+              -0.193222314119339,
+              0.25871244072914124,
+              0.6422791481018066,
+              -1.5259853601455688,
+              -1.6372978687286377
+            ],
+            "same_detection_as_int8": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "21_positive_uav_only_CAP00002",
+      "frame_sha256": "24834ab93173c620de3db1dc594f5cce22edbc662158f795718f341fbe745b97",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -30,
+            -29,
+            -38,
+            -56,
+            -56
+          ],
+          "cell": [
+            6,
+            19
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 101,
+              "ty": 74,
+              "tw": 50,
+              "th": 52
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "d7172737497ed3a8bf9e097f32b90f5be5727b03f0545699e9ab1352efca6fe0",
+          "fp32": {
+            "cell": [
+              6,
+              19
+            ],
+            "objectness": 0.0022060091530982,
+            "detected": false,
+            "box_frame_continuous": [
+              16.464494405674,
+              67.59309320206643,
+              34.7197868491437,
+              86.6528051339771
+            ],
+            "raw_head_at_top1": [
+              -6.114361763000488,
+              -0.4136587083339691,
+              -0.9408073425292969,
+              -1.4489754438400269,
+              -1.395452857017517
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -22,
+            4,
+            -31,
+            -52,
+            -59
+          ],
+          "cell": [
+            11,
+            3
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 4,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 4,
+              "tx": 131,
+              "ty": 83,
+              "tw": 54,
+              "th": 49
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "d6dd4cf9e05b58c98775c6d25a18b6468492444b936033c22c8456b3536e21c0",
+          "fp32": {
+            "cell": [
+              11,
+              3
+            ],
+            "objectness": 0.014111815319019845,
+            "detected": false,
+            "box_frame_continuous": [
+              99.92734430727155,
+              4.137941272548019,
+              120.19122681217587,
+              22.452305731571137
+            ],
+            "raw_head_at_top1": [
+              -4.246530532836914,
+              0.059302933514118195,
+              -0.7364501953125,
+              -1.3184150457382202,
+              -1.4449846744537354
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -24,
+            -25,
+            -39,
+            -46,
+            -49
+          ],
+          "cell": [
+            3,
+            16
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 105,
+              "ty": 72,
+              "tw": 61,
+              "th": 59
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "c3dbc4fa6a73ba3dcba21acc01dfa8cdeb90980addbcab29f913e77bbd87ffb3",
+          "fp32": {
+            "cell": [
+              3,
+              16
+            ],
+            "objectness": 0.007790404343629781,
+            "detected": false,
+            "box_frame_continuous": [
+              2.3615879247660985,
+              78.09460914691414,
+              24.924607897205583,
+              100.15311886188314
+            ],
+            "raw_head_at_top1": [
+              -4.847041606903076,
+              -0.36076465249061584,
+              -0.939674973487854,
+              -1.1801153421401978,
+              -1.2095756530761719
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -28,
+            -22,
+            -33,
+            -56,
+            -53
+          ],
+          "cell": [
+            18,
+            20
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 108,
+              "ty": 80,
+              "tw": 50,
+              "th": 55
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "8a4e93ef88af8943489bc90e66bbfb66d6f6fef9df91f28aa097671b2e33a03c",
+          "fp32": {
+            "cell": [
+              18,
+              20
+            ],
+            "objectness": 0.0034052215832996655,
+            "detected": false,
+            "box_frame_continuous": [
+              128.37798527216327,
+              95.18913650117078,
+              146.98426745357554,
+              115.27284021610247
+            ],
+            "raw_head_at_top1": [
+              -5.679034233093262,
+              -0.3216175436973572,
+              -0.8106730580329895,
+              -1.4254063367843628,
+              -1.3297226428985596
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "22_positive_uav_only_CAP00016",
+      "frame_sha256": "84b23577df4cb642ab49549c5d600186237aef35962362d52c6022a1fd46b40f",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -10,
+            51,
+            14,
+            -50,
+            -68
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 33,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 33,
+              "tx": 172,
+              "ty": 149,
+              "tw": 57,
+              "th": 41
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "ec07d0be0cd479e0cf065685cd9fd375ccbe55106106ee9da32677a16a5163d9",
+          "fp32": {
+            "cell": [
+              1,
+              1
+            ],
+            "objectness": 0.09936687457570492,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              17.17830022799936,
+              13.908685222765534
+            ],
+            "raw_head_at_top1": [
+              -2.2042791843414307,
+              0.7260037660598755,
+              0.28218185901641846,
+              -1.2750893831253052,
+              -1.6662545204162598
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -17,
+            39,
+            -10,
+            -48,
+            -61
+          ],
+          "cell": [
+            14,
+            4
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 10,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 10,
+              "tx": 162,
+              "ty": 112,
+              "tw": 59,
+              "th": 47
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "b65477987154c790453b247cc3eb24f8d5267334b93fa11e7dfcac2e37919622",
+          "fp32": {
+            "cell": [
+              14,
+              4
+            ],
+            "objectness": 0.03394610792528118,
+            "detected": false,
+            "box_frame_continuous": [
+              111.54961480902253,
+              8.964911342843518,
+              133.56434439081113,
+              26.540168141854753
+            ],
+            "raw_head_at_top1": [
+              -3.348445415496826,
+              0.5720883011817932,
+              -0.24873478710651398,
+              -1.2121542692184448,
+              -1.4956474304199219
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -26,
+            10,
+            -29,
+            -57,
+            -62
+          ],
+          "cell": [
+            13,
+            9
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 2,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 2,
+              "tx": 137,
+              "ty": 85,
+              "tw": 49,
+              "th": 46
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "00e6ccbfe4c110a02734ff9edca00fc8c7df531745e6a2a3f725b324feed227c",
+          "fp32": {
+            "cell": [
+              13,
+              9
+            ],
+            "objectness": 0.004941139977330992,
+            "detected": false,
+            "box_frame_continuous": [
+              45.13690361152728,
+              52.732147383263445,
+              63.15606285835917,
+              69.90348155679112
+            ],
+            "raw_head_at_top1": [
+              -5.305205821990967,
+              0.14674600958824158,
+              -0.7106572985649109,
+              -1.4650275707244873,
+              -1.5240353345870972
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -23,
+            16,
+            -25,
+            -46,
+            -54
+          ],
+          "cell": [
+            15,
+            8
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 142,
+              "ty": 91,
+              "tw": 61,
+              "th": 54
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "85b8379e7339723424c46e5bc0ddbc75776bcd303759a793865b8fcb2403c432",
+          "fp32": {
+            "cell": [
+              15,
+              8
+            ],
+            "objectness": 0.009305949893822376,
+            "detected": false,
+            "box_frame_continuous": [
+              115.02277663674208,
+              47.366411464002155,
+              137.40734924343627,
+              67.46318770361988
+            ],
+            "raw_head_at_top1": [
+              -4.667751789093018,
+              0.21589766442775726,
+              -0.6028151512145996,
+              -1.1904826164245605,
+              -1.3288997411727905
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "23_positive_uav_only_CAP00020",
+      "frame_sha256": "e035a30619828db9f37e060ab5891046b5b92e9baeecb7e9143e7d2d987a0817",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -1,
+            35,
+            -1,
+            -53,
+            -70
+          ],
+          "cell": [
+            12,
+            10
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 115,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 115,
+              "tx": 159,
+              "ty": 126,
+              "tw": 53,
+              "th": 39
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "c8b8a83209d2db7daed2565746d511dd64712163e2f107c372a7c9d6d1c9250a",
+          "fp32": {
+            "cell": [
+              12,
+              10
+            ],
+            "objectness": 0.37728298288244655,
+            "detected": false,
+            "box_frame_continuous": [
+              40.62567956654761,
+              34.77225929690561,
+              60.372521145284175,
+              49.11647770517849
+            ],
+            "raw_head_at_top1": [
+              -0.5010966658592224,
+              0.5098661184310913,
+              -0.05564585328102112,
+              -1.3510652780532837,
+              -1.7391656637191772
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -13,
+            -25,
+            -18,
+            -58,
+            -62
+          ],
+          "cell": [
+            3,
+            11
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 20,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 20,
+              "tx": 105,
+              "ty": 101,
+              "tw": 48,
+              "th": 46
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "3887fbd6e578dfe29015cfa4de48ed7170b9a405b107abc5fc4a7d8fa1686298",
+          "fp32": {
+            "cell": [
+              3,
+              11
+            ],
+            "objectness": 0.05459597852721379,
+            "detected": false,
+            "box_frame_continuous": [
+              68.95195319171349,
+              37.05822277038492,
+              86.34983982512301,
+              54.02364435483329
+            ],
+            "raw_head_at_top1": [
+              -2.851652145385742,
+              -0.35271528363227844,
+              -0.46739333868026733,
+              -1.5080498456954956,
+              -1.538708209991455
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -1,
+            35,
+            -1,
+            -53,
+            -70
+          ],
+          "cell": [
+            12,
+            4
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 115,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 115,
+              "tx": 159,
+              "ty": 126,
+              "tw": 53,
+              "th": 39
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "fdbaf607e70baac21a06e10f60a91e3b1fdd238e148a21da4afe62adeb74a4db",
+          "fp32": {
+            "cell": [
+              12,
+              4
+            ],
+            "objectness": 0.37728298288244655,
+            "detected": false,
+            "box_frame_continuous": [
+              40.62567956654761,
+              34.77225929690562,
+              60.372521145284175,
+              49.1164777051785
+            ],
+            "raw_head_at_top1": [
+              -0.5010966658592224,
+              0.5098661184310913,
+              -0.05564585328102112,
+              -1.3510652780532837,
+              -1.7391656637191772
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -13,
+            -25,
+            -18,
+            -58,
+            -62
+          ],
+          "cell": [
+            3,
+            5
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 20,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 20,
+              "tx": 105,
+              "ty": 101,
+              "tw": 48,
+              "th": 46
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "404dbf7b168d291dbec770a10897bc74f7f365448c606c553a14fae1312dd636",
+          "fp32": {
+            "cell": [
+              3,
+              5
+            ],
+            "objectness": 0.05459597852721379,
+            "detected": false,
+            "box_frame_continuous": [
+              68.95195319171349,
+              37.05822277038492,
+              86.34983982512301,
+              54.02364435483329
+            ],
+            "raw_head_at_top1": [
+              -2.851652145385742,
+              -0.35271528363227844,
+              -0.46739333868026733,
+              -1.5080498456954956,
+              -1.538708209991455
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "24_positive_uav_only_CAP00046",
+      "frame_sha256": "7813354a0f1d8c0ad7da046101c59761a8e01d71e56a4ce1378da3769e858bdb",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -22,
+            18,
+            -6,
+            -21,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 4,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 4,
+              "tx": 144,
+              "ty": 118,
+              "tw": 95,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "37cf5cc4d1815274cddb30bfeee808d1eabc969cf527a0107967488423a763ee",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.014500335851238635,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              20.05888976289694,
+              18.19500066626468
+            ],
+            "raw_head_at_top1": [
+              -4.218976974487305,
+              0.2601938843727112,
+              -0.12588782608509064,
+              -0.528629720211029,
+              -0.6632271409034729
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -23,
+            -16,
+            -21,
+            -46,
+            -45
+          ],
+          "cell": [
+            10,
+            7
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 113,
+              "ty": 96,
+              "tw": 61,
+              "th": 64
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "a64bc21bbb9ceeb147ae493b79da9d049981d7347c869069c5e2823547edd7cf",
+          "fp32": {
+            "cell": [
+              10,
+              7
+            ],
+            "objectness": 0.008970727989184106,
+            "detected": false,
+            "box_frame_continuous": [
+              94.58129523698379,
+              17.589059790504095,
+              116.94064146981607,
+              41.41710934295709
+            ],
+            "raw_head_at_top1": [
+              -4.704777240753174,
+              -0.2401796132326126,
+              -0.507536768913269,
+              -1.1919528245925903,
+              -1.1081880331039429
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -27,
+            -25,
+            -47,
+            -37,
+            -40
+          ],
+          "cell": [
+            13,
+            15
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 105,
+              "ty": 63,
+              "tw": 72,
+              "th": 70
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "3fb2f5a9e0de31fc1b69cb229bb8c2db5ec96ff780bb41c5a75445964b572a76",
+          "fp32": {
+            "cell": [
+              14,
+              15
+            ],
+            "objectness": 0.004132074149854254,
+            "detected": false,
+            "box_frame_continuous": [
+              44.36325635564894,
+              72.02294016646246,
+              70.8997841597838,
+              97.94394143234928
+            ],
+            "raw_head_at_top1": [
+              -5.484835147857666,
+              -0.37273603677749634,
+              -1.1208146810531616,
+              -0.9622788429260254,
+              -0.9945696592330933
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -27,
+            -29,
+            -23,
+            -45,
+            -43
+          ],
+          "cell": [
+            10,
+            8
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 101,
+              "ty": 93,
+              "tw": 62,
+              "th": 66
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "22c0ac492a3c8602e31e3ac28945cd7794d43c55284a2b36c84be4a7d733de7a",
+          "fp32": {
+            "cell": [
+              10,
+              9
+            ],
+            "objectness": 0.004816159122242521,
+            "detected": false,
+            "box_frame_continuous": [
+              93.98773617014285,
+              48.8947699213285,
+              117.19775514509607,
+              73.92097935904046
+            ],
+            "raw_head_at_top1": [
+              -5.330950736999512,
+              -0.41302746534347534,
+              -0.6103969216346741,
+              -1.1429942846298218,
+              -1.0423870086669922
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "25_sky_only_CAP00223",
+      "frame_sha256": "852818063e322b128a797776985ad851e3c371dbbcb78d666230fda4fa47e120",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -22,
+            14,
+            -9,
+            -20,
+            -26
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 4,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 4,
+              "tx": 140,
+              "ty": 114,
+              "tw": 96,
+              "th": 89
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "7a95268b98397af2d836373c09a21bb147d0a2a8eea26b3d378d2689ae9af060",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.013561001087932381,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              20.1799589505117,
+              18.370043358082036
+            ],
+            "raw_head_at_top1": [
+              -4.286903381347656,
+              0.1898760199546814,
+              -0.22025306522846222,
+              -0.5116567015647888,
+              -0.6383805274963379
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -25,
+            36,
+            8,
+            -70,
+            -77
+          ],
+          "cell": [
+            7,
+            1
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 2,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 2,
+              "tx": 160,
+              "ty": 140,
+              "tw": 38,
+              "th": 34
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "c25a3fc5fdedaba8f0be8b1ea982eccb7c805683a568fa8eb28e4bbbb56375d4",
+          "fp32": {
+            "cell": [
+              7,
+              1
+            ],
+            "objectness": 0.007581764215965414,
+            "detected": false,
+            "box_frame_continuous": [
+              87.37105772956916,
+              0,
+              101.5938647312653,
+              12.63379075897294
+            ],
+            "raw_head_at_top1": [
+              -4.874398708343506,
+              0.49216070771217346,
+              0.171522319316864,
+              -1.749151587486267,
+              -1.8605468273162842
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -32,
+            19,
+            -19,
+            -28,
+            -34
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 145,
+              "ty": 99,
+              "tw": 85,
+              "th": 78
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "41c3b6101a44589a6d9301e677b2f7fa09390bfc38d4bec7fdb10766c2253ee2",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.002229214696343022,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              17.967386501392365,
+              40.045101653379106
+            ],
+            "raw_head_at_top1": [
+              -6.103874206542969,
+              0.2676396369934082,
+              -0.4627264738082886,
+              -0.7212803363800049,
+              -0.8374220132827759
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -25,
+            10,
+            -11,
+            -23,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 2,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 2,
+              "tx": 137,
+              "ty": 111,
+              "tw": 92,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "89af379d1160abc7494a1f76249be1d17bf9daba2894a6d692c609c89b9a657f",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.008445563050539782,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              24,
+              83.44731041099458,
+              42.2578235956522
+            ],
+            "raw_head_at_top1": [
+              -4.765632629394531,
+              0.12421492487192154,
+              -0.2513996958732605,
+              -0.5714550614356995,
+              -0.6458969712257385
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "26_sky_only_CAP00226",
+      "frame_sha256": "7e9f12cd0c458f37ca67fd0550b0af00b5d8496c6caf13f4c2296455ccb70fc8",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -20,
+            14,
+            -4,
+            -20,
+            -25
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 6,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 6,
+              "tx": 140,
+              "ty": 121,
+              "tw": 96,
+              "th": 90
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "1b0972076aea19dba34343d0884607c6edc0900f1bb302c0024ebda1a8097834",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.02079956068451662,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              20.52620120191238,
+              18.837826223226458
+            ],
+            "raw_head_at_top1": [
+              -3.851804494857788,
+              0.2068859040737152,
+              -0.08621205389499664,
+              -0.4824756383895874,
+              -0.6077044606208801
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -25,
+            10,
+            -11,
+            -22,
+            -26
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 2,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 2,
+              "tx": 137,
+              "ty": 111,
+              "tw": 93,
+              "th": 89
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "62c3bbeca10fef52b86cc67b4d879da5daeb8a72ccbc16598fc049e0f3226e56",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.008161415416562817,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              0,
+              83.7062744406024,
+              18.141551932439462
+            ],
+            "raw_head_at_top1": [
+              -4.800142765045166,
+              0.14568525552749634,
+              -0.27313125133514404,
+              -0.5500579476356506,
+              -0.6546721458435059
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -26,
+            14,
+            -15,
+            -23,
+            -29
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 2,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 2,
+              "tx": 140,
+              "ty": 105,
+              "tw": 92,
+              "th": 84
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "cbaa933d11ca7b78ad4c1ebdae09bdbaa08d0fd6b2e5b2b134b09a3b680846e1",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.006122044297631297,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              19.395711915728736,
+              41.492989911007946
+            ],
+            "raw_head_at_top1": [
+              -5.089718341827393,
+              0.19582079350948334,
+              -0.36720842123031616,
+              -0.5825586915016174,
+              -0.7066658735275269
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -34,
+            23,
+            -20,
+            -32,
+            -37
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 0,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 0,
+              "tx": 148,
+              "ty": 98,
+              "tw": 79,
+              "th": 74
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "81804cb11c7ce17c8fc06eedca8e5b7cd3235fd5b1d019778842d3fb1258dd6f",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.0014127956839442466,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              24,
+              81.28460087655651,
+              39.42738455384635
+            ],
+            "raw_head_at_top1": [
+              -6.5607709884643555,
+              0.3010987937450409,
+              -0.49712371826171875,
+              -0.7898389101028442,
+              -0.8959388732910156
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "27_sky_only_CAP00229",
+      "frame_sha256": "2c83a507d1ee61201aac74bb0fb503e081f51709546289b00222f1e9072cbb1f",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -21,
+            18,
+            -5,
+            -20,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 5,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 5,
+              "tx": 144,
+              "ty": 120,
+              "tw": 96,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "4771f4e5d2288591541018653203e6c385a1cdb9b941e2be07a95802242c0099",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.016164281375491328,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              20.21213139232928,
+              18.27814862350504
+            ],
+            "raw_head_at_top1": [
+              -4.108654975891113,
+              0.25198662281036377,
+              -0.12207271158695221,
+              -0.5142520070075989,
+              -0.6558693051338196
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -25,
+            12,
+            -13,
+            -22,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 2,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 2,
+              "tx": 138,
+              "ty": 108,
+              "tw": 93,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "bf647012c9548ec9efe90e34d2610dfd1cb3d4dc81e10610a4d82783f7e3966c",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.007648457669165135,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              0,
+              83.67661735066659,
+              17.835895759125403
+            ],
+            "raw_head_at_top1": [
+              -4.865573406219482,
+              0.17982208728790283,
+              -0.31625622510910034,
+              -0.5557705760002136,
+              -0.6791600584983826
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -23,
+            15,
+            -7,
+            -22,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 141,
+              "ty": 117,
+              "tw": 93,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "d48410e7b674959077fd913702699a274645212abd53a11a76386a5911f76cfa",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.012516575710830122,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              19.6003336395039,
+              42.28894062031329
+            ],
+            "raw_head_at_top1": [
+              -4.368105888366699,
+              0.19759906828403473,
+              -0.17551855742931366,
+              -0.5642255544662476,
+              -0.6499526500701904
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -35,
+            19,
+            -26,
+            -30,
+            -37
+          ],
+          "cell": [
+            23,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 0,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 0,
+              "tx": 145,
+              "ty": 89,
+              "tw": 82,
+              "th": 74
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "368bab5a05dbfbd9ed9ff9fb9fdc2dc0b7ee108a427a799f5ebb3e4561c8618c",
+          "fp32": {
+            "cell": [
+              23,
+              0
+            ],
+            "objectness": 0.0012466991127932047,
+            "detected": false,
+            "box_frame_continuous": [
+              143.01448330485564,
+              24,
+              159,
+              39.159718407944865
+            ],
+            "raw_head_at_top1": [
+              -6.686008453369141,
+              0.2717919647693634,
+              -0.6106613874435425,
+              -0.7637807130813599,
+              -0.9124352335929871
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "28_sky_only_CAP00232",
+      "frame_sha256": "fe250449a019e4244a977dfa36c50397fbe559ae2cc7188b96509177214eae8b",
+      "matched_tiles": 4,
+      "mismatched_tiles": [],
+      "board_result": [],
+      "board_result_count": 0,
+      "board_Q_valid": true,
+      "per_tile": [
+        {
+          "tile": 0,
+          "raw5": [
+            -23,
+            17,
+            -9,
+            -21,
+            -28
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 3,
+            "tile": 0,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 3,
+              "tx": 143,
+              "ty": 114,
+              "tw": 95,
+              "th": 86
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "2b9a5883b3440fe78abe32b3079fa8113143d894496d07b76124b05b51ae38f6",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.011180988122965379,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              0,
+              19.936763697759826,
+              17.985934752822715
+            ],
+            "raw_head_at_top1": [
+              -4.482296466827393,
+              0.22127120196819305,
+              -0.2228516787290573,
+              -0.536116361618042,
+              -0.673721969127655
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 1,
+          "raw5": [
+            -27,
+            15,
+            -16,
+            -24,
+            -29
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 1,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 141,
+              "ty": 104,
+              "tw": 90,
+              "th": 84
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "d8a33ce220325b95f91c8b2d3a3d326626b65a98c2f78ee44df9fcc7fa6fe059",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.005941421192871305,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              0,
+              83.36931650796762,
+              17.456952455043286
+            ],
+            "raw_head_at_top1": [
+              -5.119847774505615,
+              0.19013474881649017,
+              -0.3752843737602234,
+              -0.5844403505325317,
+              -0.7093260288238525
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 2,
+          "raw5": [
+            -20,
+            19,
+            0,
+            -21,
+            -27
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 6,
+            "tile": 2,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 6,
+              "tx": 145,
+              "ty": 128,
+              "tw": 95,
+              "th": 87
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "0b3e7975c1acf41fc0f79d4697ef4886db59e9497e94bc32add18536d455730d",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.023279658256945508,
+            "detected": false,
+            "box_frame_continuous": [
+              0,
+              24,
+              20.29721856739705,
+              42.61500002809788
+            ],
+            "raw_head_at_top1": [
+              -3.7366204261779785,
+              0.26158320903778076,
+              -0.0015630722045898438,
+              -0.5075277090072632,
+              -0.6358802914619446
+            ],
+            "same_detection_as_int8": true
+          }
+        },
+        {
+          "tile": 3,
+          "raw5": [
+            -31,
+            20,
+            -15,
+            -29,
+            -34
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "int8_candidate": {
+            "detected": false,
+            "score_q8": 1,
+            "tile": 3,
+            "box_frame": null,
+            "lut_q8": {
+              "obj": 1,
+              "tx": 146,
+              "ty": 105,
+              "tw": 83,
+              "th": 78
+            }
+          },
+          "board_candidate": null,
+          "exact_match": true,
+          "int8_head_sha256": "f546ffe768107b27aa7793db11eb19c0df33d431ab475c9e834b905ec0f6f53b",
+          "fp32": {
+            "cell": [
+              0,
+              0
+            ],
+            "objectness": 0.0026622657865742463,
+            "detected": false,
+            "box_frame_continuous": [
+              64,
+              24,
+              81.88400001009413,
+              40.2896837920554
+            ],
+            "raw_head_at_top1": [
+              -5.925911903381348,
+              0.26673364639282227,
+              -0.37636280059814453,
+              -0.7290992140769958,
+              -0.8214715719223022
+            ],
+            "same_detection_as_int8": true
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "C:\\FPGA\\Projects\\UAV_CNN_PRIMER25K\\datasets\\processed\\roboflow_v10_uav96_4tiles_PROVISIONAL_V2",
+  "variant": "ROBOFLOW_V10_V2_FLOAT_BASELINE",
+  "architecture": "Script21 6/12/18/18 + head 5x24x24",
+  "model_script": "21_train_cnn_baseline_float_v1.py",
+  "loss_script": "26_train_cnn_objectness_ranking_v3.py",
+  "loss": "V3 grid-rank unchanged",
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "threshold": 0.5,
+  "seed": 2026,
+  "device": "cpu",
+  "cpu_threads": 4,
+  "selection": "BEST VAL ranking CE and BEST VAL per-tile AP50; no TEST inference",
+  "inference": "one argmax bbox per 96x96 tile; full-frame metrics NOT evaluated",
+  "warnings": [
+    "Float32 development only; NOT FPGA INT8/RTL bit-exact",
+    "Roboflow group split provisional; no final mAP claims",
+    "Roboflow positive boxes spot-checked, not human-relabelled",
+    "Watermarks and repeated video frames may affect generalization"
+  ]
+}

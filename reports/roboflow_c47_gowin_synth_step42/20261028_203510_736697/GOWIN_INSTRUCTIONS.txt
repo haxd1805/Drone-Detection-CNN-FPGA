@@ -1,0 +1,27 @@
+STEP42 TANG PRIMER 25K C47 / STEP4 SYNTHESIS-ONLY SANDBOX
+
+Source proof: Step41 PASS frozen handoff, Step39 no-reset 8/8 and Step40 3/3
+
+Part number: GW5A-LV25MG121NC1/I0
+Device variant: GW5A-25A (VERIFY board device version A vs B; Sipeed common board A)
+Top: uav_cnn_pingpong_4mac_packed_moderate_v1
+RTL: C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v
+15 HEX: C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\rom
+Gowin GUI project destination (create NEW project here): C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui
+
+Method 1: Gowin GUI
+  1. New Project under gowin_project_gui; do NOT import prior projects.
+  2. Choose exact part number GW5A-LV25MG121NC1/I0, selected variant only if confirmed.
+  3. Add ONLY RTL in Step42 src. Set top module to uav_cnn_pingpong_4mac_packed_moderate_v1.
+  4. Run Synthesis only; DO NOT run P&R, Generate Bitstream or Program FPGA yet.
+  5. Inspect the resource / warning report. Confirm ROMs are initialized, not empty.
+
+Method 2: Gowin CLI (if gw_sh available on PATH):
+  cd /d C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697
+  gw_sh run_synthesis_only.tcl
+  Note: CLI file is a planned script, NOT yet run. On variant mismatch STOP and
+  check actual Device Version in your Gowin IDE before changing only device line.
+
+DO NOT assume board pin assignments or mark Fmax/timing PASS based on synthesis.
+Do not use frozen snapshot47 self-sticky RTL; do not replace Step41 package.
+Do not run TEST, rewrite weights/HEX, or overwrite other Gowin projects.

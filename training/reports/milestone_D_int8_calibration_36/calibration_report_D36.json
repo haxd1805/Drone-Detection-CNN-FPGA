@@ -1,0 +1,96 @@
+{
+  "status": "EXPERIMENTAL_INT8_PC_REFERENCE_NOT_RTL_VALIDATED",
+  "input": "grayscale U8, scale=1/255, zp=0",
+  "channels": [
+    6,
+    10,
+    14,
+    14
+  ],
+  "checkpoint": "C:\\FPGA\\Projects\\UAV_CNN_PRIMER25K\\training\\runs\\milestone_C_finetune_moderate_20261019_230619\\model_best_val_ap50.pth",
+  "checkpoint_sha256": "f81e7b5ee9dafd3ac6b22373633746d98e02ff5f7212c708b6fb3b6a9b1cec63",
+  "train_calibration_tiles": 64,
+  "val_preview_tiles": 16,
+  "test_inferred": false,
+  "preprocessing": "96x96 grayscale U8 from existing processed dataset",
+  "quantization": {
+    "weights": "signed INT8 per output channel symmetric (-127..127)",
+    "biases": "INT32 per output channel",
+    "hidden_activations": "U8 zero-point 0; common scale per layer",
+    "head": "S8 signed per-channel output scale; output decoder MUST be modified",
+    "requant": "unsigned 32-bit Q24; half-away-from-zero (RTL magnitude rounding)"
+  },
+  "activation_scales": {
+    "conv1": 0.010077864516015146,
+    "conv2": 0.008366945678112553,
+    "conv3": 0.019964307897231158,
+    "conv4": 0.04357670428706151,
+    "head": [
+      0.13806820666696143,
+      0.010748668918459435,
+      0.022662958760899823,
+      0.021816679811853125,
+      0.021314600321251577
+    ]
+  },
+  "q24_multiplier_minmax": {
+    "conv1": [
+      911,
+      25111
+    ],
+    "conv2": [
+      43499,
+      65430
+    ],
+    "conv3": [
+      12213,
+      29141
+    ],
+    "conv4": [
+      5325,
+      29348
+    ],
+    "head": [
+      17707,
+      180793
+    ]
+  },
+  "float_val_subset": {
+    "ap50": 0.6752136752136753,
+    "f1_50": 0.6896551724137931,
+    "precision50": 0.625,
+    "recall50": 0.7692307692307693,
+    "tp": 10,
+    "fp": 6,
+    "fn": 3,
+    "gt": 13,
+    "count": 16
+  },
+  "int8_val_subset": {
+    "ap50": 0.6752136752136753,
+    "f1_50": 0.6896551724137931,
+    "precision50": 0.625,
+    "recall50": 0.7692307692307693,
+    "tp": 10,
+    "fp": 6,
+    "fn": 3,
+    "gt": 13,
+    "count": 16
+  },
+  "matching_top1_float_int8_count": 16,
+  "rtl_static_checks": {
+    "Q24_round_constant": true,
+    "signed_head": true,
+    "packed4_weights": true,
+    "uses_legacy_data_folder": true,
+    "has_fixed_12_input_channels": true,
+    "has_fixed_18_output_channels": true
+  },
+  "blockers": [
+    "Current RTL channels/ROM strides are for 6-12-18-18, not 6-10-14-14",
+    "RTL head output decoder requires per-channel S8 scales",
+    "Q24 reference NOT verified bit-exact against Icarus / actual FPGA",
+    "Calibration sample is not final; compare full Validation before approval",
+    "Provisional source split; test not used"
+  ]
+}

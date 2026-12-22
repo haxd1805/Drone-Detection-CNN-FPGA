@@ -1,0 +1,47 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v'
+Compiling module 'uav_cnn_pingpong_4mac_packed_moderate_v1'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":89)
+Extracting RAM for identifier 'c1_bias'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":159)
+Extracting RAM for identifier 'c2_bias'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":160)
+Extracting RAM for identifier 'c3_bias'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":161)
+Extracting RAM for identifier 'c4_bias'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":162)
+Extracting RAM for identifier 'hd_bias'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":163)
+Extracting RAM for identifier 'c1_mult'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":165)
+Extracting RAM for identifier 'c2_mult'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":166)
+Extracting RAM for identifier 'c3_mult'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":167)
+Extracting RAM for identifier 'c4_mult'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":168)
+Extracting RAM for identifier 'hd_mult'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":169)
+Compiling module 'uav39_sync_rom32(FILE="C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\rom\conv1_weights_i8_packed4.hex")'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":55)
+Extracting RAM for identifier 'mem'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":75)
+Compiling module 'uav39_sync_rom32(DEPTH=162,ADDR_W=8,FILE="C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\rom\conv2_weights_i8_packed4.hex")'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":55)
+Extracting RAM for identifier 'mem'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":75)
+Compiling module 'uav39_sync_rom32(DEPTH=360,ADDR_W=9,FILE="C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\rom\conv3_weights_i8_packed4.hex")'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":55)
+Extracting RAM for identifier 'mem'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":75)
+Compiling module 'uav39_sync_rom32(DEPTH=504,ADDR_W=9,FILE="C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\rom\conv4_weights_i8_packed4.hex")'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":55)
+Extracting RAM for identifier 'mem'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":75)
+Compiling module 'uav39_sync_rom32(DEPTH=28,FILE="C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\rom\head_weights_i8_packed4.hex")'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":55)
+Extracting RAM for identifier 'mem'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":75)
+Compiling module 'uav39_sdp_ram8'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":30)
+Extracting RAM for identifier 'mem'("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":44)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\src\uav_cnn_pingpong_4mac_packed_moderate_v1.v":1012)
+NOTE  (EX0101) : Current top module is "uav_cnn_pingpong_4mac_packed_moderate_v1"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\impl\gwsynthesis\UAV_CNN_PRIMER25K_V2.vg" completed
+[100%] Generate report file "C:\FPGA\Projects\UAV_CNN_RETRAIN_V2\reports\roboflow_c47_gowin_synth_step42\20261028_203510_736697\gowin_project_gui\UAV_CNN_PRIMER25K_V2\impl\gwsynthesis\UAV_CNN_PRIMER25K_V2_syn.rpt.html" completed
+GowinSynthesis finish

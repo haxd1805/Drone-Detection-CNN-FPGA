@@ -1,0 +1,54 @@
+{
+  "status": "FLOAT32_VAL_ONLY_NOT_INT8_NOT_FPGA",
+  "run_name": "roboflow_v10_c47_step4_hardneg_bbox_20261026_181523",
+  "best_model_sha256": "e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960",
+  "best_epoch": 1,
+  "dataset": "Roboflow V10 ONLY",
+  "val_tiles": 142,
+  "test_opened": false,
+  "baseline_float32": {
+    "ap50": 0.687171422955004,
+    "f1": 0.7698412698412699
+  },
+  "pilot_best_float32": {
+    "ap50": 0.699868219428774,
+    "f1": 0.7854251012145749
+  },
+  "transitions": [
+    {
+      "baseline": "FALSE_POSITIVE",
+      "pilot": "FALSE_POSITIVE",
+      "count": 11
+    },
+    {
+      "baseline": "FALSE_POSITIVE",
+      "pilot": "TRUE_NEGATIVE",
+      "count": 5
+    },
+    {
+      "baseline": "TP_LOCALIZED",
+      "pilot": "TP_LOCALIZED",
+      "count": 96
+    },
+    {
+      "baseline": "TP_LOCALIZED",
+      "pilot": "WRONG_BOX",
+      "count": 1
+    },
+    {
+      "baseline": "TRUE_NEGATIVE",
+      "pilot": "TRUE_NEGATIVE",
+      "count": 8
+    },
+    {
+      "baseline": "WRONG_BOX",
+      "pilot": "TP_LOCALIZED",
+      "count": 1
+    },
+    {
+      "baseline": "WRONG_BOX",
+      "pilot": "WRONG_BOX",
+      "count": 20
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+STEP36 STEP4 INT8/Q24 ROM EXPORT - PC READBACK ONLY
+Checkpoint SHA256: e131320a4673d2469108559638d280c2bdc572d96aec7fbce56624781d974960
+NPZ SHA256: 9f86cbbe6b8499a36ad9de5b9937fd9f56dfa138e6e5bd4d66bb738864208444
+Isolated RTL SHA256: 3d292697cf6f38535f76a478669069772a952a2046170e6cfa735a73ba212c2f
+
+The RTL index equations were checked algebraically for all valid OC-group, IC and tap combinations.
+This is NOT a cycle-simulation or RTL bit-exact certificate.
+
+ROM data layout: 32-bit uppercase HEX words, lane0 in [7:0], lane3 in [31:24].
+Weights are signed 8-bit two-complement; biases signed 32-bit; Q24 multipliers unsigned 32-bit.
+
+FILES (15):
+
+conv1: 54 weights / 18 ROM words / 18 padding lanes
+  weights: rom/conv1_weights_i8_packed4.hex  sha256=31b7cc1fe12f243164005e4260686d738c204d8bdac8c60180bb8feb1bf8f781
+  bias: rom/conv1_bias_i32.hex  sha256=5c3dee7a88fd7e91d57425d391b4773b891a7892929021859f8ab773b470c4f9
+  mult: rom/conv1_requant_mult_q24.hex  sha256=4882211d706faf11fa5e7a857e66ade06ba9ab2d290d0b96d398b66d988ae497
+
+conv2: 540 weights / 162 ROM words / 108 padding lanes
+  weights: rom/conv2_weights_i8_packed4.hex  sha256=2d835c73c5e97dc0479c8e59b522f2e0d6b9b30f9371b510c214f216a16dc1dd
+  bias: rom/conv2_bias_i32.hex  sha256=124c42f0498a6c2c8d6e1e0d956daf25a33c3126ec78231fd199add366b1f302
+  mult: rom/conv2_requant_mult_q24.hex  sha256=2dcd57be983c2a485b06576fff4e431c4701230efc571a2caeb212ce10622ef0
+
+conv3: 1260 weights / 360 ROM words / 180 padding lanes
+  weights: rom/conv3_weights_i8_packed4.hex  sha256=6c9ecb051e9f78ffbb019411442cf0ef88a6a515a51ca94a4d0121e6e02dd59e
+  bias: rom/conv3_bias_i32.hex  sha256=7975ea32186ba48d6b4a6d578d5f1dee77d92100359838b4225dd83eb272bead
+  mult: rom/conv3_requant_mult_q24.hex  sha256=039588c9dcb6eab087c1542583ef4446a155c85ed85af6f8af94c242bc8b7832
+
+conv4: 1764 weights / 504 ROM words / 252 padding lanes
+  weights: rom/conv4_weights_i8_packed4.hex  sha256=74949c7bd6f4034d7434ebd91efb62f24d13aca0dcf8f1e16f98ab7fc785eeb1
+  bias: rom/conv4_bias_i32.hex  sha256=bde1755b4e3670307fa4b97406aa08a4ceb800139607ab2a9da99f408b8bb1a9
+  mult: rom/conv4_requant_mult_q24.hex  sha256=e0d8c6f2319cde7459dfbe254805f746f4a122f4d327f765b5b920f36ee50306
+
+head: 70 weights / 28 ROM words / 42 padding lanes
+  weights: rom/head_weights_i8_packed4.hex  sha256=230c60dbb518f86712f1c9511c76a188761a558ed52b75d0c3f21c41533219b1
+  bias: rom/head_bias_i32.hex  sha256=6b60ad665cf739e80876236d0e4ce28728b638004d8a79b52a989b8fbb8bb7d8
+  mult: rom/head_requant_mult_q24.hex  sha256=3c5e24a2c4e90633446a302bb77104cd0a619e22543b6ec6c74b2cf7385a53e6
+
+BLOCKERS REMAIN:
+1. No RTL copy remapped to these HEX files.
+2. No cycle-accurate ROM lane/handshake test.
+3. No 8/8 CNN golden-vector RTL comparison.
+4. No FPGA synthesis, timing, or board test.
+Never copy ROM files over the frozen UAV_CNN_PRIMER25K project.

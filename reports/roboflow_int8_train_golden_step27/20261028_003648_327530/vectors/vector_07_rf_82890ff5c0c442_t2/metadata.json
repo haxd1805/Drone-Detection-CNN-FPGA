@@ -1,0 +1,153 @@
+{
+  "index": 7,
+  "tile_name": "rf_82890ff5c0c442_t2",
+  "split": "train",
+  "kind": "negative",
+  "source_group": "204",
+  "source_sha256": "f2dc48244f3e8dd5f0ce9effb154cd7b9adf3dbf67b816bb9dcdf1a84ecf7f53",
+  "train_image_file_sha256": "1e09c1436d70b3b011fca075706897df3d42013c5133e1b73fdc931306ab8d28",
+  "input_bin_sha256": "89fe8fdd2f26ea756f3d42c5b896594c959d6db48f5ca220b427e75b2639edc4",
+  "head_bin_sha256": "ca3bc93b7d7ea6d5348e17a476613185a663ddab9ce1a8f4f78d180e593b8232",
+  "npz_sha256": "34e687ac8ef8249f240bb405ccc97f2a257c6fc206afb9c6ea5b920e946c0806",
+  "integer_top1_index": 388,
+  "integer_top1_xy": {
+    "x": 4,
+    "y": 16
+  },
+  "integer_score_pc_reference": 0.8205438512334954,
+  "integer_bbox_xywh_pc_reference": [
+    0.1864578043236297,
+    0.6847914246779143,
+    0.33143960853623866,
+    0.3045715847266631
+  ],
+  "layers": {
+    "input_u8": {
+      "shape": [
+        96,
+        96
+      ],
+      "dtype": "uint8"
+    },
+    "conv1_acc_s64": {
+      "shape": [
+        6,
+        96,
+        96
+      ],
+      "dtype": "int64"
+    },
+    "conv1_pre_requant_s64": {
+      "shape": [
+        6,
+        48,
+        48
+      ],
+      "dtype": "int64"
+    },
+    "conv1_output_u8": {
+      "shape": [
+        6,
+        48,
+        48
+      ],
+      "dtype": "uint8"
+    },
+    "conv2_acc_s64": {
+      "shape": [
+        10,
+        48,
+        48
+      ],
+      "dtype": "int64"
+    },
+    "conv2_pre_requant_s64": {
+      "shape": [
+        10,
+        24,
+        24
+      ],
+      "dtype": "int64"
+    },
+    "conv2_output_u8": {
+      "shape": [
+        10,
+        24,
+        24
+      ],
+      "dtype": "uint8"
+    },
+    "conv3_acc_s64": {
+      "shape": [
+        14,
+        24,
+        24
+      ],
+      "dtype": "int64"
+    },
+    "conv3_pre_requant_s64": {
+      "shape": [
+        14,
+        24,
+        24
+      ],
+      "dtype": "int64"
+    },
+    "conv3_output_u8": {
+      "shape": [
+        14,
+        24,
+        24
+      ],
+      "dtype": "uint8"
+    },
+    "conv4_acc_s64": {
+      "shape": [
+        14,
+        24,
+        24
+      ],
+      "dtype": "int64"
+    },
+    "conv4_pre_requant_s64": {
+      "shape": [
+        14,
+        24,
+        24
+      ],
+      "dtype": "int64"
+    },
+    "conv4_output_u8": {
+      "shape": [
+        14,
+        24,
+        24
+      ],
+      "dtype": "uint8"
+    },
+    "head_acc_s64": {
+      "shape": [
+        5,
+        24,
+        24
+      ],
+      "dtype": "int64"
+    },
+    "head_pre_requant_s64": {
+      "shape": [
+        5,
+        24,
+        24
+      ],
+      "dtype": "int64"
+    },
+    "head_output_s8": {
+      "shape": [
+        5,
+        24,
+        24
+      ],
+      "dtype": "int8"
+    }
+  }
+}
